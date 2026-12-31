@@ -142,9 +142,9 @@ Each group is one commit and leaves `python3 -m unittest discover -s tests` gree
 
 ### 1. Classic profile and format
 
-- [ ] 1.1 Rename `modello.md` and `esempio.md`; fix every link
-- [ ] 1.2 `profilo-classico.md`: add the skeleton steps moved from `SKILL.md`; front matter header and callouts (decision 5); read-aloud length (decision 6)
-- [ ] 1.3 `esempio-classico.md`: header to front matter, quotes to callouts, nothing else
+- [x] 1.1 Rename `modello.md` and `esempio.md`; fix every link
+- [x] 1.2 `profilo-classico.md`: add the skeleton steps moved from `SKILL.md`; front matter header and callouts (decision 5); read-aloud length (decision 6)
+- [x] 1.3 `esempio-classico.md`: header to front matter, quotes to callouts, nothing else
 
 ### 2. Open-world and a-braccio profiles
 

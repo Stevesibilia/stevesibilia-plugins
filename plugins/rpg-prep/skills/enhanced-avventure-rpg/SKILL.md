@@ -58,7 +58,7 @@ Mostra lo scheletro e itera dove il master spinge. Quando chiede di scrivere tut
 
 ### 3. Scrivi il documento
 
-Leggi [references/modello.md](references/modello.md) e seguilo. Per calibrare forma e densità, la prima volta leggi anche [references/esempio.md](references/esempio.md): è un'avventura vera ristrutturata nel modello.
+Leggi [references/profilo-classico.md](references/profilo-classico.md) e seguilo. Per calibrare forma e densità, la prima volta leggi anche [references/esempio-classico.md](references/esempio-classico.md): è un'avventura vera ristrutturata nel modello.
 
 Principi del modello:
 
