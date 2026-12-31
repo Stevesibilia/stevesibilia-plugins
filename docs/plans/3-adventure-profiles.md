@@ -148,8 +148,8 @@ Each group is one commit and leaves `python3 -m unittest discover -s tests` gree
 
 ### 2. Open-world and a-braccio profiles
 
-- [ ] 2.1 `profilo-open-world.md`
-- [ ] 2.2 `profilo-a-braccio.md`
+- [x] 2.1 `profilo-open-world.md`
+- [x] 2.2 `profilo-a-braccio.md`
 
 ### 3. Not the End and Promptbook references
 

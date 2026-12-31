@@ -61,7 +61,7 @@ autore: …
 
 <!-- «sistema» è sempre compilato; «formato» è one-shot o episodio; «linguetta» è una parola breve per il bordo della pagina.
      Un campo che non serve si toglie. Un valore che contiene «: » va fra virgolette dritte.
-     Solo per un episodio di campagna, aggiungi: campagna: Nome · arco: A2. Nome · fronti: F1 a F1.2 · fili: T3, T5,
+     Solo per un episodio di campagna, aggiungi: campagna: Nome · arco: A2. Nome · fronti: [F1 a F1.2] · fili: [T3, T5],
      un campo per riga. -->
 
 ## La vicenda in breve
