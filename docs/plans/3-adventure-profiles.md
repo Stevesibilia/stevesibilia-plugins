@@ -158,9 +158,9 @@ Each group is one commit and leaves `python3 -m unittest discover -s tests` gree
 
 ### 4. The check script
 
-- [ ] 4.1 `controlla.py`: flag, detection, accepted input forms
-- [ ] 4.2 Open-world and a-braccio checks
-- [ ] 4.3 `tests/test_controlla.py`: both examples give zero errors; a classic document with two clues for a revelation fails; an open-world document with no place fails; a wrong Not the End number warns; a column mark does not hide a section
+- [x] 4.1 `controlla.py`: flag, detection, accepted input forms
+- [x] 4.2 Open-world and a-braccio checks
+- [x] 4.3 `tests/test_controlla.py`: both examples give zero errors; a classic document with two clues for a revelation fails; an open-world document with no place fails; a wrong Not the End number warns; a column mark does not hide a section
 
 ### 5. The skill
 

@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-"""Controlla un documento d'avventura scritto con il modello di enhanced-avventure-rpg.
+"""Controlla un documento d'avventura scritto con uno dei profili di enhanced-avventure-rpg.
 
-Uso: python3 controlla.py avventura.md
+Uso: python3 controlla.py avventura.md [--profilo classico|open-world|a-braccio]
+
+Senza --profilo lo riconosce dalle sezioni: «## Luoghi» è open-world; «## Scene» con
+una tabella «## Indizi» compilata è classico; tutto il resto è a-braccio.
 
 Gli errori violano il modello e vanno corretti; gli avvisi segnalano scelte da
 rivedere. Esce con 1 se c'è almeno un errore.
@@ -9,6 +12,7 @@ rivedere. Esce con 1 se c'è almeno un errore.
 
 from __future__ import annotations
 
+import argparse
 import re
 import sys
 from pathlib import Path
@@ -36,6 +40,22 @@ PREAMBLE_WORDS = 700
 SYNOPSIS_WORDS = (300, 600)
 GLOBAL_REMINDERS = 5
 
+PROFILES = ("classico", "open-world", "a-braccio")
+READ_ALOUD_WORDS = (40, 95)
+
+# Not the End: the number of negative tokens (b) that goes with each word.
+DIFFICULTY = [
+    (r"quasi impossibil[ei]", 6),
+    (r"difficilissim[oaie]", 5),
+    (r"difficil[ei]", 4),
+    (r"normal[ei]", 3),
+    (r"facilissim[oaie]", 1),
+    (r"facil[ei]", 2),
+]
+DANGER = {"per niente": None, "poco": 4, "abbastanza": 3, "molto": 2, "moltissimo": 1, "estremamente": 1}
+
+COLUMN_MARK = re.compile(r"\s*\{(?:principale|laterale)\}\s*$")
+
 
 class Report:
     def __init__(self) -> None:
@@ -49,42 +69,118 @@ class Report:
         self.warnings.append(message)
 
 
+def bare(title: str) -> str:
+    """A heading or a label without Promptbook's column mark."""
+    return COLUMN_MARK.sub("", title).strip()
+
+
+def is_named(title: str, name: str) -> bool:
+    title = bare(title)
+    return title == name or title.startswith((name + ":", name + " "))
+
+
 def section_name(title: str) -> str | None:
-    for name in REQUIRED + OPTIONAL:
-        if title == name or title.startswith(name + ":") or title.startswith(name + " "):
-            return name
-    return None
+    return next((name for name in REQUIRED + OPTIONAL if is_named(title, name)), None)
+
+
+def heads_of(lines: list[str], start: int, end: int, mark: str) -> list[tuple[str, int, int]]:
+    """The headings that open with mark in a range, as (title, start, end)."""
+    found = [i for i in range(start, end) if lines[i].startswith(mark)]
+    return [
+        (bare(lines[i][len(mark):]), i, found[n + 1] if n + 1 < len(found) else end)
+        for n, i in enumerate(found)
+    ]
 
 
 def split_sections(lines: list[str]) -> dict[str, tuple[int, int]]:
     """Map each known H2 section to its (start, end) line range."""
-    heads = [(i, line[3:].strip()) for i, line in enumerate(lines) if line.startswith("## ")]
     out = {}
-    for n, (start, title) in enumerate(heads):
-        end = heads[n + 1][0] if n + 1 < len(heads) else len(lines)
+    for title, start, end in heads_of(lines, 0, len(lines), "## "):
         name = section_name(title)
         if name:
             out[name] = (start, end)
     return out
 
 
-def check(path: Path) -> Report:
+def find_section(lines: list[str], name: str) -> tuple[int, int] | None:
+    """The first H2 section with this name, in or out of the classic template."""
+    for title, start, end in heads_of(lines, 0, len(lines), "## "):
+        if is_named(title, name):
+            return start, end
+    return None
+
+
+def has_clue_rows(lines: list[str]) -> bool:
+    span = find_section(lines, "Indizi")
+    return bool(span) and any(re.match(r"\s*\|\s*I\d+\s*\|", line) for line in lines[span[0]:span[1]])
+
+
+def detect_profile(lines: list[str]) -> str:
+    if find_section(lines, "Luoghi"):
+        return "open-world"
+    if find_section(lines, "Scene") and has_clue_rows(lines):
+        return "classico"
+    return "a-braccio"
+
+
+def system_of(lines: list[str]) -> str:
+    """The game system, from the YAML front matter or from the old bold header."""
+    if lines and lines[0].strip() == "---":
+        for line in lines[1:]:
+            if line.strip() == "---":
+                break
+            match = re.match(r"sistema:(.*)$", line)
+            if match:
+                return re.sub(r"\s#.*$", "", match.group(1)).strip().strip("\"'").strip()
+    for line in lines:
+        if line.startswith("## "):
+            break
+        match = re.search(r"\*\*Sistema:\*\*([^·]*)", line)
+        if match:
+            return match.group(1).strip()
+    return ""
+
+
+def quotes_in(lines: list[str]) -> list[tuple[str, str]]:
+    """The blockquotes, as (callout type, text). A plain quote has type ""."""
+    out: list[tuple[str, str]] = []
+    block: list[str] = []
+    for line in [*lines, ""]:
+        if line.startswith(">"):
+            block.append(line[1:].strip())
+            continue
+        if block:
+            callout = re.match(r"\[!([^\]|]+)[^\]]*\]\s*(.*)$", block[0])
+            kind = callout.group(1).strip().lower() if callout else ""
+            body = block[1:] if callout else block
+            out.append((kind, " ".join(part for part in body if part)))
+            block = []
+    return out
+
+
+def without_comments(lines: list[str]) -> list[str]:
+    """The same lines with HTML comments blanked, so that line numbers hold."""
+    text = re.sub(r"<!--.*?-->", lambda m: "\n" * m.group(0).count("\n"), "\n".join(lines), flags=re.S)
+    return text.split("\n")
+
+
+def check(path: Path, profile: str | None = None) -> tuple[str, Report]:
+    """Check a document; answers the profile used, detected when not given."""
     report = Report()
-    lines = path.read_text().splitlines()
-    sections = split_sections(lines)
+    lines = path.read_text(encoding="utf-8").splitlines()
+    profile = profile or detect_profile(lines)
+    if profile == "classico":
+        check_classic(lines, report)
+    else:
+        check_common(lines, report)
+        check_light(lines, report, npcs_required=profile == "open-world")
+        if profile == "open-world":
+            check_open_world(lines, report)
+    return profile, report
 
-    # Sections: present, and in the expected order.
-    for i, line in enumerate(lines):
-        if line.startswith("## ") and not section_name(line[3:].strip()):
-            report.warn(f"riga {i + 1}: sezione fuori modello «{line[3:].strip()}»")
-    missing = [name for name in REQUIRED if name not in sections]
-    for name in missing:
-        report.error(f"manca la sezione «## {name}»")
-    present = [name for name in REQUIRED if name in sections]
-    if [sections[n][0] for n in present] != sorted(sections[n][0] for n in present):
-        report.error("le sezioni non seguono l'ordine del modello: " + ", ".join(
-            sorted(present, key=lambda n: sections[n][0])))
 
+def check_common(lines: list[str], report: Report) -> None:
+    """What holds for every profile: dashes, blank lines, visual: and mood:."""
     # Forbidden dashes, per scrittura-italiana.
     for i, line in enumerate(lines):
         for dash in ("—", "–"):
@@ -107,10 +203,94 @@ def check(path: Path) -> Report:
                          "si attacca alla riga precedente")
 
     # visual:/mood: belong to the appendix only.
-    appendix_start = sections.get("Appendice", (len(lines), len(lines)))[0]
+    appendix_start = (find_section(lines, "Appendice") or (len(lines), len(lines)))[0]
     for i, line in enumerate(lines[:appendix_start]):
         if re.match(r"\s*(visual|mood):", line):
             report.error(f"riga {i + 1}: «{line.split(':')[0].strip()}:» fuori dall'appendice")
+
+
+def check_light(lines: list[str], report: Report, npcs_required: bool) -> None:
+    """What the two shapes without scenes need: the system and the NPCs' motives."""
+    if not system_of(lines):
+        report.warn("«sistema» è vuoto nell'intestazione")
+    if not any(title.startswith("PNG") for title, _, _ in heads_of(lines, 0, len(lines), "## ")):
+        add = report.error if npcs_required else report.warn
+        add("manca una sezione il cui nome comincia con «PNG»")
+
+
+def check_open_world(lines: list[str], report: Report) -> None:
+    text = without_comments(lines)
+    entries = {}
+    for name, label in (("Luoghi", "luogo"), ("Sfide", "sfida")):
+        span = find_section(lines, name)
+        entries[name] = heads_of(text, span[0] + 1, span[1], "### ") if span else []
+        for title, start, end in entries[name]:
+            check_read_aloud(text[start + 1:end], f"{label} «{title}»", report)
+    if not entries["Luoghi"]:
+        report.error("nessun luogo «### L1. Nome» dentro «## Luoghi»")
+    for title, start, end in entries["Sfide"]:
+        if not any("Difficoltà e pericolo" in line for line in text[start + 1:end]):
+            report.warn(f"sfida «{title}»: manca «Difficoltà e pericolo delle prove»")
+
+    for name in ("Se nessuno interviene", "Rivelazioni"):
+        if not find_section(lines, name):
+            report.warn(f"manca la sezione «## {name}»")
+
+    if "not the end" in system_of(lines).lower():
+        check_not_the_end(text, report)
+
+
+def check_read_aloud(body: list[str], where: str, report: Report) -> None:
+    texts = [text for kind, text in quotes_in(body) if kind == "leggi"]
+    if not texts:
+        report.warn(f"{where}: manca il testo da leggere («> [!leggi]»)")
+    low, high = READ_ALOUD_WORDS
+    for text in texts:
+        words = len(text.split())
+        if not low <= words <= high:
+            report.warn(f"{where}: il testo da leggere ha {words} parole (tra {low} e {high})")
+
+
+def check_not_the_end(lines: list[str], report: Report) -> None:
+    for word, instead in ((r"PG", "eroi"), (r"[Mm]aster", "narratore")):
+        found = [str(i + 1) for i, line in enumerate(lines) if re.search(rf"\b{word}\b", line)]
+        if found:
+            name = "PG" if word == "PG" else "master"
+            shown = ", ".join(found[:5]) + (f"… ({len(found)} in tutto)" if len(found) > 5 else "")
+            report.warn(f"in Not the End scrivi «{instead}», non «{name}»: righe {shown}")
+
+    for i, line in enumerate(lines):
+        for pattern, tokens in DIFFICULTY:
+            # \b keeps «difficile» out of «difficilissimo», and «facile» out of «facilissimo».
+            for match in re.finditer(rf"\b({pattern})\b\**\s*\((\d+)\s*b\b", line, re.I):
+                if int(match.group(2)) != tokens:
+                    report.warn(f"riga {i + 1}: «{match.group(1)} ({match.group(2)} b)» non segue la scala: "
+                                f"{match.group(1)} è {tokens} b")
+        for match in re.finditer(r"\b(" + "|".join(DANGER) + r") (pericolos[oaie])\b\**\s*\(([^)]*)\)", line, re.I):
+            number = re.search(r"(\d+)\s*b\b", match.group(3))
+            tokens = DANGER[match.group(1).lower()]
+            if number and int(number.group(1)) != tokens:
+                right = "non ha numero" if tokens is None else f"è {tokens} b"
+                name = f"{match.group(1)} {match.group(2)}"
+                report.warn(f"riga {i + 1}: «{name} ({number.group(1)} b)» non segue la scala: {name} {right}")
+
+
+def check_classic(lines: list[str], report: Report) -> None:
+    sections = split_sections(lines)
+
+    # Sections: present, and in the expected order.
+    for i, line in enumerate(lines):
+        if line.startswith("## ") and not section_name(line[3:].strip()):
+            report.warn(f"riga {i + 1}: sezione fuori modello «{line[3:].strip()}»")
+    missing = [name for name in REQUIRED if name not in sections]
+    for name in missing:
+        report.error(f"manca la sezione «## {name}»")
+    present = [name for name in REQUIRED if name in sections]
+    if [sections[n][0] for n in present] != sorted(sections[n][0] for n in present):
+        report.error("le sezioni non seguono l'ordine del modello: " + ", ".join(
+            sorted(present, key=lambda n: sections[n][0])))
+
+    check_common(lines, report)
 
     # The synopsis opens the document, before everything else.
     if "La vicenda in breve" in sections:
@@ -140,7 +320,7 @@ def check(path: Path) -> Report:
     scenes: dict[str, str] = {}
     if "Scene" in sections:
         start, end = sections["Scene"]
-        heads = [(i, lines[i]) for i in range(start + 1, end) if lines[i].startswith("### ")]
+        heads = [(i, bare(lines[i])) for i in range(start + 1, end) if lines[i].startswith("### ")]
         for n, (i, head) in enumerate(heads):
             match = re.match(r"### (S\d+)\. \S", head)
             if not match:
@@ -154,8 +334,9 @@ def check(path: Path) -> Report:
                     report.error(f"{match.group(1)}: manca «{label}»")
             if not re.search(r"^\|\s*Se i PG", body, re.M):
                 report.error(f"{match.group(1)}: manca la tabella «Se i PG… | Allora…»")
-            if not re.search(r"^> ?\S", body, re.M):
-                report.error(f"{match.group(1)}: manca il testo da leggere (blocco «>»)")
+            # A plain quote is read-aloud text too: documents from before the callouts.
+            if not any(kind in ("", "leggi") and text for kind, text in quotes_in(lines[i:stop])):
+                report.error(f"{match.group(1)}: manca il testo da leggere («> [!leggi]»)")
             written = re.findall(r"^- \*\*(I\d+)\.\*\* \S.{10,}", body, re.M)
             if "**Indizi qui" not in body:
                 report.warn(f"{match.group(1)}: nessun campo «Indizi qui»")
@@ -223,14 +404,14 @@ def check(path: Path) -> Report:
                 if not re.search(rf"^{key}:", block.group(0), re.M):
                     report.warn(f"{sid}: manca «{key}:» in appendice")
 
-    return report
-
 
 def main() -> int:
-    if len(sys.argv) != 2:
-        print(__doc__.strip())
-        return 2
-    report = check(Path(sys.argv[1]))
+    parser = argparse.ArgumentParser(description="Controlla un documento d'avventura di enhanced-avventure-rpg.")
+    parser.add_argument("file", type=Path)
+    parser.add_argument("--profilo", choices=PROFILES, help="se manca, è riconosciuto dalle sezioni")
+    args = parser.parse_args()
+    profile, report = check(args.file, args.profilo)
+    print(f"profilo: {profile}" + ("" if args.profilo else " (riconosciuto dalle sezioni)"))
     for message in report.errors:
         print(f"errore: {message}")
     for message in report.warnings:
