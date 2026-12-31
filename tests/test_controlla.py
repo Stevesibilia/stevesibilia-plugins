@@ -220,6 +220,17 @@ class CommonTest(CheckTest):
         self.assertEqual(report.errors, [])
         self.assertEqual(len(report.warnings), 2)
 
+    def test_a_braccio_checks_not_the_end_only_for_that_system(self):
+        text = open_world("Entrare è difficile (3 b).", extra="I PG arrivano.")
+        _, report = self.check(text, "a-braccio")
+        self.assertEqual(report.errors, [])
+        self.assert_one(report.warnings, "non segue la scala")
+        self.assert_one(report.warnings, "scrivi «eroi», non «PG»")
+
+    def test_a_braccio_of_another_system_gets_neither_warning(self):
+        text = open_world("Entrare è difficile (3 b).", system="Kulthos", extra="I PG arrivano.")
+        self.assert_clean(self.check(text, "a-braccio")[1])
+
 
 class CommandTest(unittest.TestCase):
     def run_script(self, *args):

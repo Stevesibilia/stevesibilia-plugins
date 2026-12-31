@@ -176,6 +176,8 @@ def check(path: Path, profile: str | None = None) -> tuple[str, Report]:
         check_light(lines, report, npcs_required=profile == "open-world")
         if profile == "open-world":
             check_open_world(lines, report)
+        if "not the end" in system_of(lines).lower():
+            check_not_the_end(without_comments(lines), report)
     return profile, report
 
 
@@ -235,9 +237,6 @@ def check_open_world(lines: list[str], report: Report) -> None:
     for name in ("Se nessuno interviene", "Rivelazioni"):
         if not find_section(lines, name):
             report.warn(f"manca la sezione «## {name}»")
-
-    if "not the end" in system_of(lines).lower():
-        check_not_the_end(text, report)
 
 
 def check_read_aloud(body: list[str], where: str, report: Report) -> None:
