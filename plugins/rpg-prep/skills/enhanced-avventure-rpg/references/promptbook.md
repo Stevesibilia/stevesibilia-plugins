@@ -4,7 +4,7 @@ Promptbook è l'app dove vivono le avventure del master: documento, ispirazione,
 
 ## 1. Trova il progetto
 
-`list_projects`, poi `get_project`. Se il progetto non c'è e il master lo vuole, `create_project`: come seme manda la sua idea con le sue parole, senza riassumerla, perché dopo non si cambia. Se l'avventura appartiene a una campagna, collega la campagna. Per la scelta del modello guarda `list_templates`.
+`list_projects`, poi `get_project`. Se il progetto non c'è e il master lo vuole, `create_project`: come seme manda la sua idea con le sue parole, senza riassumerla, perché dopo non si cambia. Se l'avventura appartiene a una campagna, collega la campagna. Scegli con `list_templates` un modello che dichiara già le sezioni del profilo, e passalo a `create_project`: evita tutti i passaggi del punto 3 sulle sezioni mancanti.
 
 ## 2. Leggi prima di inventare
 
@@ -18,8 +18,14 @@ Promptbook è l'app dove vivono le avventure del master: documento, ispirazione,
 `get_project` dice quale modello usa il progetto e in quale versione; `get_template` lo legge. Da lì prendi le sezioni, i campi di scene e luoghi, i prefissi degli identificativi, i tipi di riquadro e il segno dei rimandi (`→ Schede:`, `→ Sfide:`). Il **profilo dice che cosa scrivere**, il **modello dice come si chiama**: se i due nomi non coincidono, vince il modello.
 
 - Una sezione del modello che il profilo non prevede si compila lo stesso, se il master la usa; se resta vuota, diglielo.
-- Una sezione che il profilo vuole e il modello non ha **si scrive comunque**: Promptbook la conserva e la segnala con un avviso. Il connettore però riempie solo i titoli `##` che esistono già nel documento. Elenca al master i titoli mancanti e il punto in cui vanno, chiedigli di aggiungerli nell'editor dell'app, poi riempili con `replace_section`.
-- **Non cambiare mai un modello senza che il master lo chieda.** Se le sezioni mancanti sono molte, digli che un modello che le dichiara eviterebbe il problema.
+- **Non modificare mai un modello senza che il master lo chieda.**
+
+Il connettore riempie solo i titoli `##` che esistono già nel documento: rifiuta un titolo nuovo dello stesso livello. Per questo, prima di scrivere, confronta le sezioni del modello con quelle del profilo:
+
+1. **Di' che cosa manca**, in un solo messaggio: le parti del profilo che il modello non ha.
+2. **Guarda se c'è già un modello adatto** (`list_templates`). Se una versione più recente del modello del progetto dichiara quelle sezioni, proponi `update_project_template`, che aggiunge i titoli vuoti; usalo solo dopo il sì del master. Quello strumento non passa un progetto a un altro modello: se ad andare bene è un modello diverso, serve un progetto nuovo, e lo decide il master.
+3. **Altrimenti** elenca i titoli mancanti e il punto in cui vanno, chiedi al master di aggiungerli nell'editor dell'app, poi riempili con `replace_section`.
+4. **Non infilare** una sezione del profilo come `###` dentro una vicina, e non lasciar cadere il suo contenuto in silenzio: ciò che non ha ancora un posto si riferisce al master, con il testo pronto.
 
 ## 4. Scrivi per sezioni
 
