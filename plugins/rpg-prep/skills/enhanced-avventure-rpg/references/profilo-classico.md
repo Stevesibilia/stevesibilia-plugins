@@ -1,4 +1,37 @@
-# Modello del documento
+# Profilo classico
+
+L'avventura investigativa a scene: una domanda drammatica, un orologio che avanza da sé, scene autosufficienti, indizi che portano alle rivelazioni e un tracker per spuntarli. È la forma giusta per i sistemi con misteri pubblicati (Kulthos, Il Richiamo di Cthulhu) e per ogni sessione con un'apertura e un climax.
+
+Per calibrare forma e densità, la prima volta leggi anche [esempio-classico.md](esempio-classico.md): è un'avventura vera ristrutturata nel modello.
+
+## Costruisci lo scheletro
+
+0. **La vicenda in breve.** Il canovaccio in cinque blocchi (vedi «Principi»): scrivilo quando lo scheletro è stabile, perché riassume tutto il resto.
+1. **Domanda drammatica.** Una domanda aperta sulle scelte dei PG, senza la risposta dentro.
+2. **Rivelazioni.** Le 3-5 conclusioni che i PG devono poter raggiungere (R1, R2…). Per ognuna, **almeno tre indizi** (I1, I2…), in almeno due scene diverse. È la regola dei tre indizi: uno si perde, uno si fraintende, il terzo regge.
+3. **Orologio.** 4-6 passi di ciò che l'antagonista fa se nessuno interviene, ognuno con il suo segnale percepibile. L'ultimo passo è il climax che arriva da sé. Sostituisce il vecchio «se i giocatori ignorano l'esca».
+4. **Inizio forte.** Un evento già in corso che chiede una reazione. Solo ciò che i PG vedono e sentono; poi fermati.
+5. **Situazioni.** 4-6 scene per 3-4 ore, senza ordine obbligato salvo apertura e climax. Ognuna con cosa c'è in gioco, cosa succede da sé, reazioni del mondo. Segna come **(facoltativa)** la scena da tagliare per prima se manca il tempo.
+6. **PNG.** Vuole, teme, segno distintivo, e **una frase che direbbe**. Per i PNG del master puoi scrivere piani e reazioni. Aggiungi 5-6 nomi di riserva adatti all'ambientazione.
+7. **Climax flessibile.** Il piano dell'antagonista, le forze in campo, le regole della situazione, i punti fissi, cosa resta da decidere. Niente percorsi predefiniti.
+
+## Principi
+
+- **In testa, la vicenda in breve.** Il documento si apre sempre con «La vicenda in breve»: il canovaccio per il master, da leggere prima della sessione, perché il colpo d'occhio presuppone che il master conosca già la storia. Cinque blocchi brevi in prosa: il passato (cosa è successo prima e chi l'ha causato), la situazione di stasera (cosa vuole l'antagonista e cosa farà), come si gioca (la forma della serata, luogo per luogo, senza le scelte dei PG), come può finire (gli esiti possibili e cosa li provoca), cosa tiene insieme la serata (i legami dei PG con la storia e la domanda di fondo). Fra 300 e 600 parole. Se i PG hanno un incarico o un motivo per essere lì che va spiegato, segue una sezione «Antefatto» (chi li manda, perché loro, cosa sanno, il viaggio).
+- **Prima pagina per orientarsi.** Dopo la vicenda in breve, tutto ciò che sta fra «A colpo d'occhio» e «Inizio forte» entra in una schermata: colpo d'occhio, cose da non perdere, orologio, verità del mondo. Massimo 700 parole.
+- **Due livelli di promemoria.** «Da non perdere stasera» (al massimo 5 righe) contiene solo ciò che attraversa tutta la sessione. Ogni scena apre con il suo «Da non perdere qui»: indizi da seminare, momenti meccanici (prove, tiri speciali, risorse), segreti dei PG che la scena tocca. Una cosa sta in un livello solo.
+- **Scene autosufficienti.** Dentro la scena c'è tutto ciò che serve per giocarla: chi è presente con la sua frase, le prove, e gli **indizi scritti per esteso** (`- **I4.** Il quaderno di Salvi: … (R1, R2)`), mai solo il loro numero. La tabella «Indizi» in fondo resta come tracker. Le schede complete stanno in «Schede»; la scena dice solo «→ Schede: Donato».
+- **Un testo da leggere per ogni scena.** Ogni scena, compreso il climax, apre con un riquadro `> [!leggi]` di 45-80 parole. L'«Inizio forte» può essere più lungo: è l'unico momento in cui il tavolo ascolta e basta.
+- **Reazioni in tabella.** «Se i PG… | Allora…»: la prima colonna è una scelta possibile, mai una previsione.
+- **Immagini e musica in appendice.** `visual:` e `mood:` stanno solo in «Appendice: immagini e musica», sotto lo stesso titolo della scena (`### S3. Nome`).
+
+## Controlli propri di questo profilo
+
+- **Indizi.** Ogni rivelazione ha almeno tre indizi; ogni indizio compare in almeno una scena.
+- **Deragliamenti.** Le risposte alle scelte non previste vanno nella riga «Se deragliano» della scena giusta, e l'elenco in «Prima della sessione».
+- **Riflettori.** Ogni PG ha almeno una scena che parla a lui, senza dire cosa ne farà.
+
+## Modello del documento
 
 Segui quest'ordine di sezioni. I titoli di livello 2 (`##`) sono fissi: lo script di controllo li cerca per nome. «La vicenda in breve» apre sempre il documento; «Antefatto» è facoltativa. I commenti fra `<!-- -->` spiegano la regola e non vanno nel documento.
 
@@ -13,15 +46,23 @@ Il master li trova con una ricerca (Ctrl+F) in Joplin, in un editor o su carta. 
 **Righe vuote.** Ogni campo in grassetto è un paragrafo a sé: una riga vuota prima e dopo. Senza riga vuota, Joplin e ogni visualizzatore Markdown attaccano il campo alla riga precedente. Il modello qui sotto le mostra tutte; non toglierle.
 
 ```markdown
-# [Titolo]
+---
+titolo: …
+sottotitolo: …
+sistema: …
+formato: one-shot
+durata: 4 ore
+giocatori: …
+ambientazione: luogo, data, arco di tempo della sessione
+tempi: S1 30' · S2-S4 2 ore · S5 1 ora · margine 30'
+linguetta: …
+autore: …
+---
 
-**Sistema:** … · **Formato:** one-shot / episodio · **Durata:** 4 ore · **Giocatori:** …
-
-**Ambientazione:** luogo, data, arco di tempo della sessione
-
-**Tempi:** S1 30' · S2-S4 2 ore · S5 1 ora · margine 30'
-
-**Campagna:** [nome] · **Arco:** A2. [nome] · **Fronti:** F1 a F1.2 · **Fili:** T3, T5 <!-- solo per un episodio di campagna -->
+<!-- «sistema» è sempre compilato; «formato» è one-shot o episodio; «linguetta» è una parola breve per il bordo della pagina.
+     Un campo che non serve si toglie. Un valore che contiene «: » va fra virgolette dritte.
+     Solo per un episodio di campagna, aggiungi: campagna: Nome · arco: A2. Nome · fronti: [F1 a F1.2] · fili: [T3, T5],
+     un campo per riga. -->
 
 ## La vicenda in breve
 
@@ -94,6 +135,7 @@ Il master li trova con una ricerca (Ctrl+F) in Joplin, in un editor o su carta. 
 
 ## Inizio forte
 
+> [!leggi]
 > [Testo da leggere o parafrasare. Solo ciò che i PG vedono, sentono, odorano.
 > Nessuna rivelazione, nessuna emozione attribuita ai PG. Finisce su qualcosa che chiede una reazione.]
 
@@ -123,7 +165,8 @@ Ordine: S1 apre, S5 chiude; S2, S3 e S4 in qualunque ordine. S4 è facoltativa.
 
 - [ ] [indizio da seminare, momento meccanico, segreto di un PG che la scena tocca]
 
-> [Testo da leggere quando la scena comincia: 2-4 frasi, solo ciò che si percepisce,
+> [!leggi]
+> [Testo da leggere quando la scena comincia: 45-80 parole, solo ciò che si percepisce,
 > nessuna rivelazione, nessuna emozione dei PG. Finisce su qualcosa che chiede una reazione.]
 
 **Cosa succede da sé**
@@ -140,6 +183,9 @@ Ordine: S1 apre, S5 chiude; S2, S3 e S4 in qualunque ordine. S4 è facoltativa.
 
 - **I1.** [cosa si trova o si sente, e come] (R1)
 - **I4.** … (R1, R2)
+
+> [!documento] Titolo
+> [Solo se la scena ha un documento da consegnare: il suo testo.]
 
 **Prove e regole:** [termini e difficoltà del sistema, o «[da manuale]»]
 

@@ -1,14 +1,16 @@
+---
+titolo: L'Ancora di Sabaoth
+sistema: Kulthos
+formato: one-shot
+durata: 4 ore
+giocatori: 3 Dormienti pregenerati
+ambientazione: Messina, 28 dicembre 1908, dalle 5:20 al tramonto
+tempi: S1 30' · S2-S4 2 ore · S5 1 ora · margine 30'
+---
+
 <!-- Esempio di calibrazione: un'avventura vera (Kulthos, one-shot) ristrutturata nel modello.
      Serve a vedere forma e densità; non riusarne i contenuti in altre avventure.
      Le schede delle minacce sono riassunte: quelle complete stanno nel codex di GDR Archive. -->
-
-# L'Ancora di Sabaoth
-
-**Sistema:** Kulthos · **Formato:** one-shot · **Durata:** 4 ore · **Giocatori:** 3 Dormienti pregenerati
-
-**Ambientazione:** Messina, 28 dicembre 1908, dalle 5:20 al tramonto
-
-**Tempi:** S1 30' · S2-S4 2 ore · S5 1 ora · margine 30'
 
 ## La vicenda in breve
 
@@ -67,6 +69,7 @@ Il dottor Umberto Salvi, medico e amico di Neri da vent'anni, ha letto nelle car
 
 ## Inizio forte
 
+> [!leggi]
 > Vi siete addormentati tardi, nella casa-biblioteca del professor Aleramo Neri, dopo una serata di lettura e vino. Ora è buio, e il buio si muove. Il pavimento è inclinato, l'aria è polvere densa da masticare. Un boato continua da qualche parte sotto di voi, come una gola che non smette di urlare. I libri cadono a pioggia. Fuori, la città grida con mille voci, poi con meno.
 >
 > Le ombre si allungano verso il mare, il suono arriva un istante prima del movimento, e per un battito c'è la sensazione di qualcosa di enorme che apre gli occhi.
@@ -102,6 +105,7 @@ Ordine: S1 apre, S5 chiude; S2, S3 e S4 in qualunque ordine.
 - [ ] Neri pronuncia le sue due frasi prima di morire.
 - [ ] Dissonanza: il crollo e la morte di Neri sotto gli occhi dei PG.
 
+> [!leggi]
 > Una trave è venuta giù di traverso, fra gli scaffali rovesciati. Sotto, fra i libri e la polvere, si muove una mano con gli occhiali spezzati ancora stretti fra le dita. Una voce rauca chiama i vostri nomi. Sopra le vostre teste, il soffitto scricchiola di nuovo.
 
 **Cosa succede da sé**
@@ -143,6 +147,7 @@ Ordine: S1 apre, S5 chiude; S2, S3 e S4 in qualunque ordine.
 - [ ] Elena conosce il posto: ci veniva a lavorare con Salvi.
 - [ ] Il quaderno ricostruisce il rito, non il prezzo del sigillo.
 
+> [!leggi]
 > Il muro esterno dell'ambulatorio è crollato sulla strada. Dentro, odore di etere e di carta bruciata; fogli ovunque, e appesi a una parete i disegni dello Stretto tracciati come un corpo disteso. Da sotto un armadio rovesciato, qualcuno prega a voce bassa.
 
 **Cosa succede da sé**
@@ -182,6 +187,7 @@ Ordine: S1 apre, S5 chiude; S2, S3 e S4 in qualunque ordine.
 - [ ] Padre Ignazio è il confessore di Donato e lo conosceva come un uomo diverso.
 - [ ] Dissonanza: i soldati che si muovono e parlano all'unisono.
 
+> [!leggi]
 > Una piazza di macerie e fuochi, sotto la facciata spaccata del Duomo. Soldati perfettamente immobili tra le rovine; sopravvissuti in ginocchio, in file ordinate. Un tamburo batte da solo. Un ufficiale si volta verso di voi, e i suoi uomini si voltano nello stesso istante.
 
 **Cosa succede da sé**
@@ -223,6 +229,7 @@ Ordine: S1 apre, S5 chiude; S2, S3 e S4 in qualunque ordine.
 - [ ] Saro conosce il villaggio e la canzone; Mena è sua nonna.
 - [ ] Dissonanza: chi si immerge e vede la forma umana nella roccia.
 
+> [!leggi]
 > Barche rovesciate sulla spiaggia, reti strappate, un faro in lontananza. Il mare ha mille riflessi, come occhi, e guardano tutti verso la città. Sulla riva una vecchia canta, sempre la stessa strofa, e si interrompe quando vi vede arrivare.
 
 **Cosa succede da sé**
@@ -263,6 +270,7 @@ Ordine: S1 apre, S5 chiude; S2, S3 e S4 in qualunque ordine.
 - [ ] Se Salvi perde la fede, diventa l'Avatar di Sabaoth.
 - [ ] Dissonanza: la manifestazione di Sabaoth sullo Stretto.
 
+> [!leggi]
 > Il mare ribolle. Il cielo si torce in colori impossibili. Sulla punta, un uomo in cappotto nero è chino su un'ancora di bronzo incastrata nella roccia, e intorno a lui quattro figure pregano a voce bassa, senza sbagliare una parola. Alle vostre spalle, sulla strada, passi che battono tutti insieme.
 
 **Cosa succede da sé**
