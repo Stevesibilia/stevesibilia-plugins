@@ -46,7 +46,7 @@ Leggi, in quest'ordine, ciò a cui hai accesso:
 
 1. **RPG Promptbook**, se ci sono i suoi strumenti: il progetto dell'avventura (log dei brainstorm, seme e ispirazione, ricerche) e quello della campagna. Leggi [references/promptbook.md](references/promptbook.md) prima di usarli.
 2. **GDR Archive**: brief della campagna, personaggi (desideri, paure, segreti, legami), ultime sessioni, voci del codex.
-3. **Joplin**, solo se il resto manca: la nota **«Campagna: <nome>»** scritta da `campagna-rpg`.
+3. **Joplin**, per ultimo e solo per un episodio di campagna: la nota **«Campagna: <nome>»**, che `campagna-rpg` salva ancora lì.
 
 Per un episodio di campagna prendi l'arco corrente (la sua funzione, la sua domanda, le sue rivelazioni), la posizione degli orologi dei fronti, i fili aperti e gli agganci dei PG. L'episodio serve la funzione dell'arco senza diventare un copione: i fronti avanzano da sé, i fili si offrono, non si impongono.
 
@@ -65,6 +65,8 @@ La forma non dipende dal sistema: un'avventura di Kulthos può essere open world
 | `a-braccio`  | l'open world ridotto all'essenziale, per chi improvvisa       | una preparazione leggera, «a braccio», con qualunque sistema                     | [profilo-a-braccio.md](references/profilo-a-braccio.md), e [profilo-open-world.md](references/profilo-open-world.md) per i campi |
 | `open-world` | luoghi, moventi, calendario, rivelazioni a più strade, sfide  | Not the End                                                                      | [profilo-open-world.md](references/profilo-open-world.md) e [esempio-open-world.md](references/esempio-open-world.md)            |
 | `classico`   | scene, orologio, rivelazioni con tre indizi ciascuna, tracker | le indagini nei sistemi con misteri pubblicati (Kulthos, Il Richiamo di Cthulhu) | [profilo-classico.md](references/profilo-classico.md) e [esempio-classico.md](references/esempio-classico.md)                    |
+
+Per un caso che la tabella non copre, proponi la forma che serve meglio la premessa (un'indagine con un'apertura e un climax è classica, un territorio da girare è open world) e chiedi conferma.
 
 Leggi solo i file del profilo scelto. Per **Not the End**, con qualunque profilo, leggi anche [sistema-not-the-end.md](references/sistema-not-the-end.md).
 

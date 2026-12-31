@@ -177,12 +177,12 @@ Each group is one commit and leaves `python3 -m unittest discover -s tests` gree
 
 ### 7. Verify and hand back
 
-- [ ] 7.1 `python3 -m unittest discover -s tests`
-- [ ] 7.2 `controlla.py` on both examples: zero errors each
-- [ ] 7.3 The five real adventures, outside the repository (see below): zero errors each
-- [ ] 7.4 `grep -rn "—\|–" plugins/rpg-prep/skills/enhanced-avventure-rpg` shows only the lines that name the forbidden characters
-- [ ] 7.5 Format the Markdown you touched with `npx --yes prettier@3 --write <files>`, then rerun 7.1 and 7.2
-- [ ] 7.6 Hand back with the literal output of 7.1 to 7.4
+- [x] 7.1 `python3 -m unittest discover -s tests`
+- [x] 7.2 `controlla.py` on both examples: zero errors each
+- [x] 7.3 The five real adventures, outside the repository (see below): zero errors each
+- [x] 7.4 `grep -rn "—\|–" plugins/rpg-prep/skills/enhanced-avventure-rpg` shows only the lines that name the forbidden characters
+- [x] 7.5 Format the Markdown you touched with `npx --yes prettier@3 --write <files>`, then rerun 7.1 and 7.2
+- [x] 7.6 Hand back with the literal output of 7.1 to 7.4
 
 ## Verification on real adventures
 
