@@ -80,7 +80,7 @@ Solo se il master li chiede. (Manuale pp. 27-28.) Un eroe pregenerato segue la c
 - un nome;
 - la risposta al riquadro della scheda «Per cosa sono disposto a rischiare?».
 
-Niente legame, niente segreto, niente domanda aperta: sono del profilo classico, non di questo gioco. Resta un personaggio giocante: non scrivere mai che cosa farà.
+Niente legame, niente segreto, niente domanda aperta: valgono per altri sistemi, non per questo gioco. Resta un personaggio giocante: non scrivere mai che cosa farà.
 
 Di solito basta di meno: una sezione **«Tratti, risorse e nomi suggeriti»** (come in Black Dahlia pp. 14-15) con liste di archetipi, qualità, abilità, risorse e nomi, da cui ognuno compone il suo eroe.
 

@@ -4,7 +4,7 @@ Promptbook è l'app dove vivono le avventure del master: documento, ispirazione,
 
 ## 1. Trova il progetto
 
-`list_projects`, poi `get_project`. Se il progetto non c'è e il master lo vuole, `create_project`: come seme manda la sua idea con le sue parole, senza riassumerla, perché dopo non si cambia. Se l'avventura appartiene a una campagna, collega la campagna. Scegli con `list_templates` un modello che dichiara già le sezioni del profilo, e passalo a `create_project`: evita tutti i passaggi del punto 3 sulle sezioni mancanti.
+`list_projects`, poi `get_project`. Se il progetto non c'è e il master lo vuole, scegli prima il profilo (passo 2 della skill), poi `create_project`: come seme manda la sua idea con le sue parole, senza riassumerla, perché dopo non si cambia. Se l'avventura appartiene a una campagna, collega la campagna. Scegli con `list_templates` un modello che dichiara già le sezioni del profilo, e passalo a `create_project`: evita tutti i passaggi del punto 3 sulle sezioni mancanti.
 
 ## 2. Leggi prima di inventare
 

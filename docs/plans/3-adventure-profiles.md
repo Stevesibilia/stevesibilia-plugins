@@ -25,6 +25,7 @@ The owner's words on the aim: the skill must be able to create adventures correc
 11. **`controlla.py` becomes profile-aware** (details in task group 4). Reason: it fails three valid adventures out of four today, and cannot see a missing read-aloud in an open-world document.
 12. **Joplin stays as a fallback only.** Context comes first from Promptbook (brainstorm log, seed and inspiration, research notes, the campaign project) and GDR Archive. The line about the Joplin note «Campagna: <nome>» stays, after those. Delivery: Promptbook when a project exists or the master wants one, otherwise a file. Reason: the owner retired Joplin for adventures; `campagna-rpg` still writes there until a later change.
 13. **Challenges in today's Promptbook have no id.** Under «Sfide» a challenge is `### <Nome>`, cited from a place as `→ Sfide: <Nome>` (the marker is the template's). An id such as `S1.` in the heading breaks the reference: Promptbook cuts a reference at the first «. ». Ids come with a later Promptbook change. Also, the synopsis section must be the first section, so «Voce d'apertura» goes right after «Dettagli dell'indagine». Both facts were measured against `promptbook-format` on 2026-12-31.
+14. **The skill no longer offers impagina-avventura at delivery:** Promptbook makes the PDF, and the owner retires that skill in a later change.
 
 ## Rejected
 
@@ -164,9 +165,9 @@ Each group is one commit and leaves `python3 -m unittest discover -s tests` gree
 
 ### 5. The skill
 
-- [ ] 5.1 `SKILL.md` body: golden rule, pregenerated characters (decision 7), workflow with profile choice and Promptbook, common writing principles, checks, delivery
-- [ ] 5.2 `description`: says it writes classic, open-world and «a braccio» adventures, in Promptbook or as a file, for any system including Not the End; keeps the Italian trigger phrases and adds «avventura open world», «one-shot a braccio», «indagine per Not the End»
-- [ ] 5.3 `SKILL.md` is at most 130 lines
+- [x] 5.1 `SKILL.md` body: golden rule, pregenerated characters (decision 7), workflow with profile choice and Promptbook, common writing principles, checks, delivery
+- [x] 5.2 `description`: says it writes classic, open-world and «a braccio» adventures, in Promptbook or as a file, for any system including Not the End; keeps the Italian trigger phrases and adds «avventura open world», «one-shot a braccio», «indagine per Not the End»
+- [x] 5.3 `SKILL.md` is at most 130 lines
 
 ### 6. Evals, version, README
 
