@@ -153,8 +153,8 @@ Each group is one commit and leaves `python3 -m unittest discover -s tests` gree
 
 ### 3. Not the End and Promptbook references
 
-- [ ] 3.1 `sistema-not-the-end.md`
-- [ ] 3.2 `promptbook.md`
+- [x] 3.1 `sistema-not-the-end.md`
+- [x] 3.2 `promptbook.md`
 
 ### 4. The check script
 
