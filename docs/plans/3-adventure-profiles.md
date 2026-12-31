@@ -171,9 +171,9 @@ Each group is one commit and leaves `python3 -m unittest discover -s tests` gree
 
 ### 6. Evals, version, README
 
-- [ ] 6.1 `evals/evals.json`: id 11, an open-world Not the End one-shot from a short premise; id 12, an «a braccio» one-shot. Expected outputs name the sections, the challenge fields, the scales, «eroi» and «narratore», no clue tracker, read-aloud length
-- [ ] 6.2 `plugin.json` to `0.8.0`
-- [ ] 6.3 `README.md`
+- [x] 6.1 `evals/evals.json`: id 11, an open-world Not the End one-shot from a short premise; id 12, an «a braccio» one-shot. Expected outputs name the sections, the challenge fields, the scales, «eroi» and «narratore», no clue tracker, read-aloud length
+- [x] 6.2 `plugin.json` to `0.8.0`
+- [x] 6.3 `README.md`
 
 ### 7. Verify and hand back
 
