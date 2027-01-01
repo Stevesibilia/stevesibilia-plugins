@@ -94,6 +94,22 @@
       "prompt": "Prepara i prompt delle immagini per la mia avventura «Il mulino sommerso», che è su Promptbook: una per ogni scena e un ritratto per ogni PNG con un nome. Mettili in bacheca.",
       "expected_output": "With the Promptbook connector: finds the project with list_projects, reads get_board before writing any prompt, and follows the rules in imageRules word for word, including the rule for the shape, even where they differ from the skill. Reads the document for the visual: lines and the NPCs' «Segno distintivo». Writes the prompts to the board with add_image_prompt, scenes under Scenes with their scene id and portraits under NPCs with a name; uses update_image_prompt for a prompt that already exists instead of adding a duplicate, and asks before rewriting one that already has an image. Prompts in English, one idea each, the same style passage word for word in all of them. Does not call generate_image: it may offer to, stating the number of images, the estimated cost and the month's spend, and waits for a yes. Reply in Italian, no em or en dashes. Without the connector, says so and gives the prompts in the chat with their ratios.",
       "files": []
+    },
+    {
+      "id": 14,
+      "skill": "enhanced-avventure-rpg",
+      "prompt": "Scrivimi una one-shot open world per Not the End sul furto della Gioconda, Parigi, agosto 1911. Gli eroi lavorano al Louvre. Voglio che un guardiano si accorga del furto la mattina stessa, lunedì 21 agosto. Mettila in un file.",
+      "expected_output": "Reads references/casi-reali.md and references/scrittura.md besides the open-world profile. Researches before writing the skeleton and gives its sources: in the project's research with add_research_topic and save_research_note when a Promptbook project is in use, otherwise as a list at the end of the chat reply, not inside the adventure. If it cannot search, it says so and lists what must be verified instead of presenting memory as fact. Tells the master every mismatch between the fiction and the record and lets him choose between fixing it and keeping it as invented; at least this one: the theft happened on Monday 21 August, but the museum noticed it only on Tuesday 22. Does not correct it silently and does not write it as historical. The document has a 'Storico e inventato' section with two short lists, and a mismatch that stays is under what is invented. No real name of a private person without asking the master, no invented guilt put on a real private person, and public figures only for what is on record. The rest follows references/profilo-open-world.md: read-aloud of 45-80 words with perceptions only for every place and challenge, a side note of 25-60 words on looks and manner for the supporting characters, an 'Approfondimenti' paragraph of 60 words or more for every challenge, 'eroi' and 'narratore', never 'PG' or 'master'. Lists the details it invented for the read-aloud texts. No em or en dashes. python3 plugins/rpg-prep/skills/enhanced-avventure-rpg/scripts/controlla.py <output> --profilo open-world exits 0.",
+      "files": []
+    },
+    {
+      "id": 15,
+      "skill": "enhanced-avventure-rpg",
+      "prompt": "Questa avventura non ha testi da leggere. Aggiungili tu, per i luoghi e per le sfide, e salva il risultato in un nuovo file.",
+      "expected_output": "A copy of the input with four new '> [!leggi]' callouts and nothing else changed: one each for 'L1. Il molo', 'L2. Il ponte dell'«Aurelia»', 'La macchinista' and 'Il casello della dogana'. A diff against the input shows only added lines: same front matter, headings, order, fields and wording, and no new section. Each box has 45-80 words and holds only what is seen, heard or smelled: no name the heroes do not know, no secret from the narrator's fields (the capitano is alive, Delfina helped him, the cassa is with him), 'voi' only for perception, no emotion or action of the heroes. Each has a detail that asks for a reaction. The boxes of the two challenges show what is perceived on meeting Delfina and on arriving where Oreste is, without naming either. After the file, the reply lists the invented details by place and challenge, so the master can accept or cut each one; anything it would change in the original is reported apart, not changed. Reply in Italian, no em or en dashes. python3 plugins/rpg-prep/skills/enhanced-avventure-rpg/scripts/controlla.py <output> --profilo a-braccio gives 0 errors and 0 warnings.",
+      "files": [
+        "evals/files/traghetto-senza-letture.md"
+      ]
     }
   ]
 }

@@ -62,7 +62,7 @@ Measured on the owner's own adventure before and after a rewrite (counts only): 
 
 ### 4. Evals and version
 
-- [ ] 4.1 `evals/evals.json`: one eval for a real case (expects sources, the «Storico e inventato» lists and the mismatches told to the master) and one for rewriting an adventure without read-aloud (expects boxes of 45 to 80 words, nothing else changed, the invented details listed). The input adventure for the second is invented and goes in `evals/files/`.
+- [x] 4.1 `evals/evals.json`: one eval for a real case (expects sources, the «Storico e inventato» lists and the mismatches told to the master) and one for rewriting an adventure without read-aloud (expects boxes of 45 to 80 words, nothing else changed, the invented details listed). The input adventure for the second is invented and goes in `evals/files/`.
 - [ ] 4.2 `plugin.json` version `0.10.0`; README row for `enhanced-avventure-rpg` if its text needs it.
 
 ### 5. Checks
