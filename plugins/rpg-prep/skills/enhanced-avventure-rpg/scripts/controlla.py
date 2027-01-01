@@ -44,8 +44,6 @@ NO_READ_ALOUD = "manca il testo da leggere («> [!leggi]»)"
 PROFILES = ("classico", "open-world", "a-braccio")
 READ_ALOUD_WORDS = (40, 95)
 INSIGHT_WORDS = 40
-# «Sfide» is the Not the End name; «Schede» is the sheet section of the other templates.
-CHALLENGE_SECTIONS = ("Sfide", "Schede")
 
 # Not the End: the number of negative tokens (b) that goes with each word.
 DIFFICULTY = [
@@ -242,13 +240,15 @@ def check_insights(lines: list[str], report: Report) -> None:
 
 
 def check_challenges(lines: list[str], report: Report) -> None:
-    """A challenge has its read-aloud text, in the shapes without scenes."""
+    """A challenge has its read-aloud text, in the shapes without scenes.
+
+    Only under «Sfide»: a sheet under «Schede» is not a challenge.
+    """
     text = without_comments(lines)
-    for name in CHALLENGE_SECTIONS:
-        span = find_section(lines, name)
-        for title, start, end in heads_of(text, span[0] + 1, span[1], "### ") if span else []:
-            if not read_aloud_in(text[start + 1:end]):
-                report.warn(f"sfida «{title}»: {NO_READ_ALOUD}")
+    span = find_section(lines, "Sfide")
+    for title, start, end in heads_of(text, span[0] + 1, span[1], "### ") if span else []:
+        if not read_aloud_in(text[start + 1:end]):
+            report.warn(f"sfida «{title}»: {NO_READ_ALOUD}")
 
 
 def check_light(lines: list[str], report: Report, npcs_required: bool) -> None:

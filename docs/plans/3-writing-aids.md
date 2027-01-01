@@ -31,7 +31,7 @@ Measured on the owner's own adventure before and after a rewrite (counts only): 
     - the section «Storico e inventato»: two short lists;
     - real victims and their families: no real name of a victim or a private person without asking the master; no invented guilt put on a real private person; public figures only for what is on record;
     - ask the table's limits once when the case involves real deaths.
-11. **`controlla.py` gains two warnings, no new error:** a challenge (`###` under «Sfide», or under the template's sheet section) without a `> [!leggi]` box, in the open-world and a-braccio profiles; and an «Approfondimenti» field under 40 words. Warnings only: a master may want a bare challenge.
+11. **`controlla.py` gains two warnings, no new error:** a challenge (`###` under «Sfide») without a `> [!leggi]` box, in the open-world and a-braccio profiles; and an «Approfondimenti» field under 40 words. Warnings only: a master may want a bare challenge.
 12. **Examples are invented.** No sentence of the owner's adventures goes in the repository. The existing `esempio-open-world.md` may be cited and, where it breaks a rule of this plan, fixed.
 
 ## Rejected
@@ -39,6 +39,16 @@ Measured on the owner's own adventure before and after a rewrite (counts only): 
 - **A word target for context prose** (the brief suggested 500 to 700): the owner said length is not a constraint.
 - **Putting the craft in each profile file:** three copies that drift.
 - **An error for a missing read-aloud in a challenge:** the a-braccio profile allows a bare one.
+
+## Departures accepted in review
+
+- **Bare challenges:** the open-world profile already warned on them, so the new part of the first warning is a-braccio; the length of a box is still checked only in open-world.
+- **Short «Approfondimenti»:** the warning runs in all three profiles, classic included; a missing field does not warn.
+- **`esempio-open-world.md`:** it gained four side notes and a longer one for Calvi, fuller «Approfondimenti», and lost an action of the heroes in the L4 box.
+- **A-braccio:** its «Contesto» keeps the 150-300 words, and the profile says a challenge may stay without read-aloud text; the checker still warns.
+- **«Voce d'apertura»:** section 2 of `profilo-open-world.md` keeps its 70-135 words, so the number is in two places.
+- **«Storico e inventato» in the classic profile:** `casi-reali.md` says the «sezione fuori modello» warning is expected; the checker did not change for it.
+- **Eval 14:** it uses a real event with no victims, the theft of the Mona Lisa in 1911; the planted mismatch is the day the theft was noticed.
 
 ## Tasks
 

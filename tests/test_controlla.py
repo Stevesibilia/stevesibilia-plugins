@@ -244,7 +244,7 @@ class WritingAidsTest(CheckTest):
         return open_world() + "\n" + text + "\n"
 
     def test_a_bare_challenge_warns_once_in_the_shapes_without_scenes(self):
-        for section in ("Sfide", "Sfide {principale}", "Schede"):
+        for section in ("Sfide", "Sfide {principale}"):
             text = self.without_challenge_text(system="Kulthos").replace("## Sfide", f"## {section}")
             for profile in ("open-world", "a-braccio"):
                 with self.subTest(section=section, profile=profile):
@@ -252,6 +252,12 @@ class WritingAidsTest(CheckTest):
                     self.assertEqual(report.errors, [])
                     self.assertEqual(len(report.warnings), 1, report.warnings)
                     self.assert_one(report.warnings, self.BARE)
+
+    def test_a_sheet_needs_no_read_aloud_text(self):
+        text = self.without_challenge_text(system="Kulthos").replace("## Sfide", "## Schede")
+        for profile in ("open-world", "a-braccio"):
+            with self.subTest(profile):
+                self.assert_clean(self.check(text, profile)[1])
 
     def test_a_handout_or_a_comment_is_not_the_challenge_text(self):
         for block in ("> [!documento] Lettera\n> Cara Ada.", f"<!--\n{READ_ALOUD}\n-->"):
