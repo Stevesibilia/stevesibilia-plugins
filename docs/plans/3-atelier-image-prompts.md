@@ -49,11 +49,11 @@ Today the plugin ships `midjourney-prompts`, which writes Midjourney syntax (`--
 ### 3. Evals and version
 
 - [x] 3.1 `evals/evals.json`: eval 2 targets `atelier-prompts`; its expectations ask for sentence prompts, a ratio beside each, no Midjourney flags, and no generation without asking. Add one eval for a Promptbook project: the expected behaviour is to read the board first and write prompts to it.
-- [ ] 3.2 `plugin.json` version `0.9.0`.
+- [x] 3.2 `plugin.json` version `0.9.0`.
 
 ### 4. Checks
 
-- [ ] 4.1 `grep -rni midjourney --exclude-dir=archive --exclude-dir=.git .` finds only the new skill's trigger words and its one line saying Atelier replaced it, plus this plan.
-- [ ] 4.2 `python3 -m unittest discover -s plugins/rpg-prep/skills/enhanced-avventure-rpg/tests` still passes (22 tests).
-- [ ] 4.3 `evals/evals.json` parses, and every path it names exists.
-- [ ] 4.4 `grep -n "—\|–"` on every file touched finds nothing new in Italian text.
+- [x] 4.1 `grep -rni midjourney --exclude-dir=archive --exclude-dir=.git .` finds only the new skill's trigger words and its one line saying Atelier replaced it, plus this plan.
+- [x] 4.2 `python3 -m unittest discover -s tests` still passes (22 tests).
+- [x] 4.3 `evals/evals.json` parses, and every path it names exists.
+- [x] 4.4 `grep -n "—\|–"` on every file touched finds nothing new in Italian text.
