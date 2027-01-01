@@ -38,9 +38,9 @@ After this change the review attacks each shape with the right questions and wor
 ### 1. Review
 
 - [x] 1.1 Plan committed on the branch.
-- [ ] 1.2 `revisione-avventura/SKILL.md`: steps 1, 2, 3 and 6 per decisions 1, 5 and 7; the description names open-world and «a braccio» adventures and Promptbook.
-- [ ] 1.3 `references/attacchi-avventura.md` reorganised and `references/attacchi-open-world.md` written (decisions 2 to 4).
-- [ ] 1.4 `references/tavoli.md` and `references/rapporto.md` updated (decisions 1 and 6).
+- [x] 1.2 `revisione-avventura/SKILL.md`: steps 1, 2, 3 and 6 per decisions 1, 5 and 7; the description names open-world and «a braccio» adventures and Promptbook.
+- [x] 1.3 `references/attacchi-avventura.md` reorganised and `references/attacchi-open-world.md` written (decisions 2 to 4).
+- [x] 1.4 `references/tavoli.md` and `references/rapporto.md` updated (decisions 1 and 6).
 
 ### 2. Campaign
 
