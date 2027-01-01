@@ -37,8 +37,8 @@ Today the plugin ships `midjourney-prompts`, which writes Midjourney syntax (`--
 ### 1. The new skill
 
 - [x] 1.1 Plan committed on the branch.
-- [ ] 1.2 Write `plugins/rpg-prep/skills/atelier-prompts/SKILL.md` from decisions 1 and 3 to 11. Keep it near the length of the old skill (80 lines); no `references/` folder unless something truly does not fit.
-- [ ] 1.3 Output format section with one worked example (a scene) showing the prompt, its ratio line, and the one-line note on what shot it is and where it is used at the table. The example is invented.
+- [x] 1.2 Write `plugins/rpg-prep/skills/atelier-prompts/SKILL.md` from decisions 1 and 3 to 11. Keep it near the length of the old skill (80 lines); no `references/` folder unless something truly does not fit.
+- [x] 1.3 Output format section with one worked example (a scene) showing the prompt, its ratio line, and the one-line note on what shot it is and where it is used at the table. The example is invented.
 
 ### 2. Retire the old skill
 
