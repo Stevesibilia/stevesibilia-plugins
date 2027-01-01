@@ -49,8 +49,8 @@ After this change the review attacks each shape with the right questions and wor
 
 ### 3. Evals, docs, version
 
-- [ ] 3.1 `evals/evals.json`: one eval reviewing an invented open-world adventure with three planted faults (an unreachable place, a revelation with one path, a read-aloud that names the culprit); the file goes in `evals/files/`. Update any eval of the two skills that the changes make wrong.
-- [ ] 3.2 README and INSTALL where they describe the two skills and the chain; `plugin.json` version one minor above the current one.
+- [x] 3.1 `evals/evals.json`: one eval reviewing an invented open-world adventure with three planted faults (an unreachable place, a revelation with one path, a read-aloud that names the culprit); the file goes in `evals/files/`. Update any eval of the two skills that the changes make wrong.
+- [x] 3.2 README and INSTALL where they describe the two skills and the chain; `plugin.json` version one minor above the current one.
 
 ### 4. Checks
 
