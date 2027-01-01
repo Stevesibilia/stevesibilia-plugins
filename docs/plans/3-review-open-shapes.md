@@ -54,7 +54,7 @@ After this change the review attacks each shape with the right questions and wor
 
 ### 4. Checks
 
-- [ ] 4.1 `python3 -m unittest discover -s tests` passes.
-- [ ] 4.2 `evals/evals.json` parses and every path it names exists.
-- [ ] 4.3 Every relative link in the three skills' Markdown resolves.
-- [ ] 4.4 `grep -n "—\|–"` on every file touched finds nothing new.
+- [x] 4.1 `python3 -m unittest discover -s tests` passes.
+- [x] 4.2 `evals/evals.json` parses and every path it names exists.
+- [x] 4.3 Every relative link in the three skills' Markdown resolves.
+- [x] 4.4 `grep -n "—\|–"` on every file touched finds nothing new.

@@ -71,7 +71,8 @@ Skills trigger when the request matches their description. A typical flow:
 
 ```
 > Progetta la campagna: Venezia 1923, le isole della laguna si svuotano
-  → campagna-rpg writes the Joplin note «Campagna: La Laguna Muta»
+  → campagna-rpg writes the campaign project in RPG Promptbook,
+    or the Joplin note «Campagna: La Laguna Muta» without it
 
 > Prepara l'avventura di sabato per Symbaroum: il villaggio ai margini
   del Davokar è stato abbandonato in una notte
