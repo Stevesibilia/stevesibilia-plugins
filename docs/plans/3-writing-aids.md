@@ -63,12 +63,12 @@ Measured on the owner's own adventure before and after a rewrite (counts only): 
 ### 4. Evals and version
 
 - [x] 4.1 `evals/evals.json`: one eval for a real case (expects sources, the «Storico e inventato» lists and the mismatches told to the master) and one for rewriting an adventure without read-aloud (expects boxes of 45 to 80 words, nothing else changed, the invented details listed). The input adventure for the second is invented and goes in `evals/files/`.
-- [ ] 4.2 `plugin.json` version `0.10.0`; README row for `enhanced-avventure-rpg` if its text needs it.
+- [x] 4.2 `plugin.json` version `0.10.0`; README row for `enhanced-avventure-rpg` if its text needs it.
 
 ### 5. Checks
 
-- [ ] 5.1 `python3 -m unittest discover -s tests` passes.
-- [ ] 5.2 `controlla.py` on both examples with their profile: 0 errors.
-- [ ] 5.3 `evals/evals.json` parses and every path it names exists.
-- [ ] 5.4 `grep -n "—\|–"` on every file touched finds nothing new.
-- [ ] 5.5 Every relative link in the skill's Markdown resolves.
+- [x] 5.1 `python3 -m unittest discover -s tests` passes.
+- [x] 5.2 `controlla.py` on both examples with their profile: 0 errors.
+- [x] 5.3 `evals/evals.json` parses and every path it names exists.
+- [x] 5.4 `grep -n "—\|–"` on every file touched finds nothing new.
+- [x] 5.5 Every relative link in the skill's Markdown resolves.
