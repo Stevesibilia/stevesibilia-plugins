@@ -50,9 +50,9 @@ Measured on the owner's own adventure before and after a rewrite (counts only): 
 
 ### 2. Skill and profiles
 
-- [ ] 2.1 `SKILL.md`: step 4 points to `scrittura.md`; step 1 points to `casi-reali.md` when the premise is a real case; step 6 gains the list of invented details (decision 3); the rewrite case (decision 4) goes where step 3 speaks of an adventure already written. Keep `SKILL.md` under 125 lines.
-- [ ] 2.2 `profilo-open-world.md` and `profilo-a-braccio.md`: sections 3, 9 and 11 point to `scrittura.md` instead of repeating it; «Approfondimenti» and the side notes follow decisions 6 and 7.
-- [ ] 2.3 Check `esempio-open-world.md` against decisions 2, 6 and 7 and fix what fails, changing as little as possible.
+- [x] 2.1 `SKILL.md`: step 4 points to `scrittura.md`; step 1 points to `casi-reali.md` when the premise is a real case; step 6 gains the list of invented details (decision 3); the rewrite case (decision 4) goes where step 3 speaks of an adventure already written. Keep `SKILL.md` under 125 lines.
+- [x] 2.2 `profilo-open-world.md` and `profilo-a-braccio.md`: sections 3, 9 and 11 point to `scrittura.md` instead of repeating it; «Approfondimenti» and the side notes follow decisions 6 and 7.
+- [x] 2.3 Check `esempio-open-world.md` against decisions 2, 6 and 7 and fix what fails, changing as little as possible.
 
 ### 3. Checker
 

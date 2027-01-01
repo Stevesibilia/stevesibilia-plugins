@@ -40,7 +40,10 @@ Renato Calvi, geologo della Società, ha rifatto di sua iniziativa i sondaggi su
 Lunedì ha consegnato la relazione al direttore dei lavori, Ettore Brusa. Brusa l'ha chiusa in un cassetto e gli ha detto di tornare a Milano. Calvi è rimasto: martedì notte è salito alla cava per fotografare le crepe, e la galleria gli è franata alle spalle. È vivo, con una gamba rotta, e ha acqua per pochi giorni.
 
 > [!riquadro|laterale] Renato Calvi
-> Quarant'anni, magro, occhiali legati con lo spago. Parla a bassa voce e finisce sempre le frasi. Porta scarponi da montagna sotto il vestito buono.
+> Quarant'anni, magro, occhiali legati con lo spago. Parla a bassa voce e finisce sempre le frasi. Porta scarponi da montagna sotto il vestito buono. Quando cammina conta i passi, e se lo interrompono ricomincia.
+
+> [!riquadro|laterale] Ettore Brusa
+> Cinquant'anni, cappotto di buon taglio, scarpe senza un filo di fango. Parla per cifre e scadenze, e chiude le frasi degli altri. Ogni pochi minuti tira fuori l'orologio, anche quando ce n'è uno al muro.
 
 ### Chi porta il caso agli eroi
 
@@ -52,6 +55,12 @@ Nives Dal Pont affittava una stanza a Calvi. Giovedì mattina la Società manda 
 ### Il paese diviso
 
 Chi ha firmato per le case nuove non vuole storie: un rinvio significa un altro inverno senza indennizzo. Chi non ha firmato spera in qualunque cosa fermi l'acqua. Un geologo scomparso serve a tutti e due, e ognuno ne racconta una versione.
+
+> [!riquadro|laterale] Berto Zanin
+> Spalle larghe, polvere bianca nelle rughe, due dita in meno alla mano sinistra. Risponde tardi e con una parola sola. Quando pensa canta a bocca chiusa, sempre la stessa aria.
+
+> [!riquadro|laterale] Maresciallo Sartori
+> Giovane per il grado, divisa stirata, occhi di chi dorme poco. Dà del lei a tutti, anche ai bambini. Prende appunti su un taccuino e prima di voltare pagina rilegge a voce alta.
 
 ## PNG: moventi e scopi
 
@@ -173,7 +182,7 @@ Voci in paese, da distribuire a piacere:
 ### L4. Il cimitero
 
 > [!leggi]
-> Le fosse sono aperte in fila, e accanto a ognuna c'è una cassetta di zinco con un nome scritto a gesso. Tre uomini scavano con il fazzoletto sulla bocca. Un prete in maniche di camicia tiene un registro e segna una croce a ogni cassetta chiusa. Non alza la testa quando arrivate. In fondo, contro il muro, una fila di lapidi è già stata staccata e numerata.
+> Le fosse sono aperte in fila, e accanto a ognuna c'è una cassetta di zinco con un nome scritto a gesso. Tre uomini scavano con il fazzoletto sulla bocca. Un prete in maniche di camicia tiene un registro e segna una croce a ogni cassetta chiusa. Non alza la testa. In fondo, contro il muro, una fila di lapidi è già stata staccata e numerata.
 
 **Che posto è:** il camposanto dietro la chiesa. Da venerdì è un cantiere anche questo.
 
@@ -188,6 +197,9 @@ Voci in paese, da distribuire a piacere:
 
 - Don Aldo non rivela una confessione. Può dire che «chi cerca un uomo vivo non dovrebbe guardare in basso».
 - Fra i morti da spostare ci sono tre cavatori del 1934: la data della prima frana.
+
+> [!riquadro|laterale] Don Aldo
+> Settant'anni, maniche di camicia, terra sotto le unghie. Parla per proverbi, e quando non può rispondere ne dice uno che non c'entra. Tocca ogni cassetta con due dita prima di lasciarla andare.
 
 ### L5. La cava vecchia
 
@@ -229,7 +241,7 @@ Voci in paese, da distribuire a piacere:
 
 **Approfondimenti**
 
-Brusa non è un assassino e non sa dov'è Calvi: crede davvero che sia partito offeso, e la valigia gli sembra una seccatura. Ha letto la relazione due volte. Si è convinto che un anno di ritardo costi più di un rischio «teorico», e che un geologo giovane esageri. Messo davanti a Calvi vivo, cede; messo davanti a una minaccia, chiama i carabinieri.
+Brusa non è un assassino e non sa dov'è Calvi: crede davvero che sia partito offeso, e la valigia gli sembra una seccatura. Ha letto la relazione due volte. Si è convinto che un anno di ritardo costi più di un rischio «teorico», e che un geologo giovane esageri. Messo davanti a Calvi vivo, cede; messo davanti a una minaccia, chiama i carabinieri. Se gli eroi tornano, li fa aspettare fuori; da venerdì nega che la relazione sia mai esistita, perché l'ha bruciata.
 
 > [!riquadro|laterale] Obiettivi
 >
@@ -259,7 +271,7 @@ Brusa non è un assassino e non sa dov'è Calvi: crede davvero che sia partito o
 
 **Approfondimenti**
 
-Calvi è lucido e sa quanto tempo ha. Attraverso le pietre può dire dove sono le fotografie delle crepe (nella macchina, con lui) e che cosa c'è scritto nella relazione. Se gli eroi arrivano sabato dopo l'alba, la galleria ha un palmo d'acqua e ogni difficoltà sale di 1.
+Calvi è lucido e sa quanto tempo ha. Attraverso le pietre può dire dove sono le fotografie delle crepe (nella macchina, con lui) e che cosa c'è scritto nella relazione. Vuole che le fotografie escano prima di lui. Se sente discutere o tremare i puntelli smette di lamentarsi e dà istruzioni, con le misure. A chi se ne va e torna risponde più piano, e con meno parole. Se gli eroi arrivano sabato dopo l'alba, la galleria ha un palmo d'acqua e ogni difficoltà sale di 1.
 
 > [!riquadro|laterale] Conseguenze
 >
@@ -290,7 +302,7 @@ Calvi è lucido e sa quanto tempo ha. Attraverso le pietre può dire dove sono l
 
 **Approfondimenti**
 
-Berto ha visto Calvi salire alla cava martedì notte, ha sentito la frana ed è sceso senza dire niente. Lo credeva una spia della Società. Da allora non beve. Il suo piano non può fermare la diga: può solo rompere una paratoia e uccidere chi ci lavora sopra. Lo sa, in fondo. Quello che vuole davvero è che qualcuno gli dica che l'uomo nella cava è ancora vivo.
+Berto ha visto Calvi salire alla cava martedì notte, ha sentito la frana ed è sceso senza dire niente. Lo credeva una spia della Società. Da allora non beve. Il suo piano non può fermare la diga: può solo rompere una paratoia e uccidere chi ci lavora sopra. Lo sa, in fondo. Quello che vuole davvero è che qualcuno gli dica che l'uomo nella cava è ancora vivo. Messo alle strette alza la voce e si avvicina alla cassa. Se gli eroi tornano con una prova che Calvi respira, posa la miccia e va a prendere i puntelli.
 
 > [!riquadro|laterale] Informazioni
 > Se si fida, Berto dice:

@@ -52,6 +52,8 @@ Per un episodio di campagna prendi l'arco corrente (la sua funzione, la sua doma
 
 Chiedi al master solo ciò che manca: sistema e genere, chi c'è al tavolo, vincoli pratici (one-shot o episodio, durata, scene che sogna). Se l'avventura tocca temi pesanti, chiedi una volta quali sono i limiti del tavolo. Se il master dà solo un'atmosfera, proponi tre premesse diverse nella struttura e lascia scegliere.
 
+Se la premessa è un **caso reale** (un fatto accaduto, un luogo che esiste, un momento storico preciso), leggi [casi-reali.md](references/casi-reali.md) prima dello scheletro: la ricerca con le fonti viene prima dell'invenzione.
+
 ### 2. Scegli il profilo
 
 La forma non dipende dal sistema: un'avventura di Kulthos può essere open world. Decidi così, fermandoti al primo caso che vale:
@@ -74,11 +76,13 @@ Leggi solo i file del profilo scelto. Per **Not the End**, con qualunque profilo
 
 Segui i passi del profilo, mostra lo scheletro e itera dove il master spinge. Quando chiede di scrivere tutto, scrivi tutto.
 
-Se il master porta un'avventura già scritta, ristrutturala nel profilo giusto senza cambiarne i contenuti, e segnala a parte le frasi che violano la regola d'oro.
+Se il master porta un'avventura già scritta, ristrutturala nel profilo giusto senza cambiarne i contenuti, e segnala a parte le frasi che violano la regola d'oro. Se chiede solo i **testi da leggere** che mancano, aggiungi i riquadri, non cambiare nient'altro ed elenca i dettagli inventati (vedi [scrittura.md](references/scrittura.md)).
 
 ### 4. Scrivi il documento
 
 Il profilo dà le sezioni e il loro contenuto. In un progetto Promptbook i **nomi** li dà il modello del progetto: come leggerlo, scrivere per sezioni e trattare le parti che il modello non ha sta in [promptbook.md](references/promptbook.md). Non modificare mai un modello senza che il master lo chieda.
+
+**Prima di scrivere o riscrivere un testo, leggi [scrittura.md](references/scrittura.md)**, con qualunque profilo: testi da leggere, contesto, note sui PNG, approfondimenti delle sfide, voce d'apertura, tratti e nomi suggeriti.
 
 Principi validi per ogni profilo:
 
@@ -109,5 +113,7 @@ Principi validi per ogni profilo:
 
 - **In Promptbook**, se il progetto esiste o il master ne vuole uno. Riferisci errori e avvisi rimasti, chiudi con una voce nel log dei brainstorm e le cose da fare. Il PDF per il tavolo si fa nell'app, con il suo pulsante PDF.
 - **In un file**, altrimenti: dove il master chiede, o `avventure/<campagna>/<titolo>.md`. Se il master usa ancora Joplin e lo chiede, crea la nota lì.
+
+In tutti e due i casi **elenca al master i dettagli inventati** nei testi da leggere (un odore, un oggetto, un suono), luogo per luogo, così può accettarli o tagliarli uno per uno. In Promptbook l'elenco va anche nella voce del log dei brainstorm.
 
 Alla fine, se c'è un'appendice, proponi di generare immagini o musica con `atelier-prompts` o con le skill di Suno.
