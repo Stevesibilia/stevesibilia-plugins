@@ -20,7 +20,7 @@ Plan for `Stevesibilia/stevesibilia-plugins#3`, change `p133.c11` of control-roo
 - [x] 1 Plan committed on the branch.
 - [x] 2 `git mv plugins/rpg-prep/skills/impagina-avventura archive/skills/impagina-avventura`; row in `archive/README.md`.
 - [x] 3 Pointers, README, INSTALL, `plugin.json` and marketplace descriptions (decisions 1 and 2).
-- [ ] 4 `evals/evals.json` per decisions 3 and 5; new input files are invented and go in `evals/files/`.
+- [x] 4 `evals/evals.json` per decisions 3 and 5; new input files are invented and go in `evals/files/`.
 - [ ] 5 Release workflow step (decision 4).
 - [ ] 6 README table (decision 6); `plugin.json` version one minor above the current one.
 - [ ] 7 Checks: the tests pass; `evals/evals.json` parses and every path it names exists; `grep -rni impagina --exclude-dir=archive --exclude-dir=.git .` finds only the plans under `docs/plans/`; every relative link in the skills' Markdown resolves; no new em or en dash.

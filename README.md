@@ -33,6 +33,31 @@ Claude Code installs `essentials` with `rpg-prep`, because `rpg-prep` depends on
 
 [INSTALL.md](INSTALL.md) has the details and a zip fallback for claude.ai.
 
+## Eval coverage
+
+Which eval in `evals/evals.json` covers which skill and shape. «None» marks a gap. The evals are prompts with an expected output, to run with a model by hand; the release workflow runs only the unit tests in `tests/`.
+
+| Skill                    | Shape or case                                                | Evals |
+| ------------------------ | ------------------------------------------------------------ | ----- |
+| `enhanced-avventure-rpg` | Classic, written from a premise                              | 4     |
+| `enhanced-avventure-rpg` | Classic, an existing adventure restructured                  | 5     |
+| `enhanced-avventure-rpg` | Open world, Not the End one-shot                             | 11    |
+| `enhanced-avventure-rpg` | Open world, real case                                        | 14    |
+| `enhanced-avventure-rpg` | «A braccio», Not the End one-shot                            | 12    |
+| `enhanced-avventure-rpg` | «A braccio», read-aloud texts added to an existing adventure | 15    |
+| `revisione-avventura`    | Classic                                                      | 8     |
+| `revisione-avventura`    | Open world                                                   | 16    |
+| `revisione-avventura`    | «A braccio»                                                  | None  |
+| `revisione-avventura`    | Campaign                                                     | 9     |
+| `campagna-rpg`           | New campaign                                                 | 6     |
+| `campagna-rpg`           | Update after sessions                                        | 7     |
+| `atelier-prompts`        | Prompts in the chat                                          | 2     |
+| `atelier-prompts`        | Prompts on the Promptbook board                              | 13    |
+| `suno-prompts`           | Session music                                                | 3     |
+| `suno-prompt-creator`    | Any                                                          | None  |
+| `cronaca-di-sessione`    | Any                                                          | None  |
+| `scrittura-italiana`     | Any                                                          | None  |
+
 ## Layout
 
 ```
@@ -46,5 +71,6 @@ plugins/essentials/
 archive/skills/                    superseded skills, kept for reference
 docs/similar-skills.md             similar skills found online, and what was borrowed
 evals/                             eval prompts and expected outputs
+tests/                             unit tests of the check script, run before each release
 dist/                              zips built by CI on each tag (fallback for claude.ai)
 ```
