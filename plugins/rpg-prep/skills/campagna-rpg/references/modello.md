@@ -1,6 +1,6 @@
-# Modello della nota di campagna
+# Modello della campagna
 
-Titolo della nota in Joplin: **«Campagna: <nome>»**.
+Titolo della nota in Joplin: **«Campagna: <nome>»**. In un progetto RPG Promptbook il contenuto è lo stesso, ma titolo, intestazione e sezioni li dà il modello del progetto: [campagna-in-promptbook.md](campagna-in-promptbook.md) dice dove va ogni parte.
 
 Segui quest'ordine di sezioni. I titoli di livello 2 (`##`) sono fissi: lo script di controllo li cerca per nome. I commenti fra `<!-- -->` spiegano la regola e non vanno nella nota.
 
@@ -11,7 +11,7 @@ Identificativi, ricercabili con Ctrl+F:
 - **T1, T2…** per i fili;
 - **R1, R2…** per le rivelazioni degli archi.
 
-**Righe vuote.** Ogni campo in grassetto è un paragrafo a sé, con una riga vuota prima e dopo. Senza riga vuota, Joplin lo attacca alla riga precedente.
+**Righe vuote.** Ogni campo in grassetto è un paragrafo a sé, con una riga vuota prima e dopo. Senza riga vuota si attacca alla riga precedente.
 
 ```markdown
 # Campagna: [Nome]

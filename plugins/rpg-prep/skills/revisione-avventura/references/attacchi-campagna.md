@@ -1,6 +1,6 @@
 # Attacchi per una campagna
 
-Cinque attacchi per una nota «Campagna: <nome>» o qualsiasi piano di campagna. Usa la mappa costruita al passo 2, estesa a fronti, archi e finali.
+Cinque attacchi per una campagna scritta con `campagna-rpg` (un progetto Promptbook o una nota «Campagna: <nome>») o per qualsiasi piano di campagna. Usa la mappa costruita al passo 2, estesa a fronti, archi e finali.
 
 ## 1. Fronti e antagonisti
 
@@ -48,6 +48,6 @@ Domande:
 
 - Le verità del mondo si contraddicono fra loro o con i fronti?
 - Ogni filo aperto ha un modo per essere ripagato, e un arco dove può succedere?
-- Ci sono fili ripagati nella nota ma ancora aperti nelle sessioni giocate, o viceversa?
+- Ci sono fili ripagati nel documento ma ancora aperti nelle sessioni giocate, o viceversa?
 - Dopo un aggiornamento, orologi, archi e fili coincidono con ciò che le sessioni registrano?
 - I cinque elementi reggono: personaggi, conflitto, contesto, climax, cambiamento?

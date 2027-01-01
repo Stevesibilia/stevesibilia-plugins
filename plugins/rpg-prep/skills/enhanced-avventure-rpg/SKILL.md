@@ -44,11 +44,11 @@ Pregenerati e **cast di supporto** (i giocatori interpretano PNG del passato di 
 
 Leggi, in quest'ordine, ciò a cui hai accesso:
 
-1. **RPG Promptbook**, se ci sono i suoi strumenti: il progetto dell'avventura (log dei brainstorm, seme e ispirazione, ricerche) e quello della campagna. Leggi [references/promptbook.md](references/promptbook.md) prima di usarli.
+1. **RPG Promptbook**, se ci sono i suoi strumenti: il progetto dell'avventura (log dei brainstorm, seme e ispirazione, ricerche) e, per un episodio, quello della campagna, che scrive `campagna-rpg`. Leggi [references/promptbook.md](references/promptbook.md) prima di usarli.
 2. **GDR Archive**: brief della campagna, personaggi (desideri, paure, segreti, legami), ultime sessioni, voci del codex.
-3. **Joplin**, per ultimo e solo per un episodio di campagna: la nota **«Campagna: <nome>»**, che `campagna-rpg` salva ancora lì.
+3. **Joplin**, solo per un episodio la cui campagna non ha un progetto Promptbook: la nota **«Campagna: <nome>»** di `campagna-rpg`. Se ci sono tutti e due, vale il progetto.
 
-Per un episodio di campagna prendi l'arco corrente (la sua funzione, la sua domanda, le sue rivelazioni), la posizione degli orologi dei fronti, i fili aperti e gli agganci dei PG. L'episodio serve la funzione dell'arco senza diventare un copione: i fronti avanzano da sé, i fili si offrono, non si impongono.
+Per un episodio di campagna prendi l'arco corrente (la sua funzione, la sua domanda, le sue rivelazioni), la posizione degli orologi dei fronti, i fili aperti e gli agganci dei PG. L'episodio serve la funzione dell'arco senza diventare un copione: i fronti avanzano da sé, i fili si offrono, non si impongono. In un progetto Promptbook l'arco corrente è quello con **Stato:** in corso.
 
 Chiedi al master solo ciò che manca: sistema e genere, chi c'è al tavolo, vincoli pratici (one-shot o episodio, durata, scene che sogna). Se l'avventura tocca temi pesanti, chiedi una volta quali sono i limiti del tavolo. Se il master dà solo un'atmosfera, proponi tre premesse diverse nella struttura e lascia scegliere.
 

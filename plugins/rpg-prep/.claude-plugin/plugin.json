@@ -1,7 +1,7 @@
 {
   "name": "rpg-prep",
-  "description": "Toolkit for tabletop RPG game masters: campaign design, table-ready adventure prep in three shapes (classic, open world, light prep) with RPG Promptbook support, print-ready adventure PDFs, adversarial story review, session chronicles, Atelier image prompts, Suno ambience prompts.",
-  "version": "0.10.0",
+  "description": "Toolkit for tabletop RPG game masters: campaign design, table-ready adventure prep in three shapes (classic, open world, light prep), RPG Promptbook support, print-ready adventure PDFs, adversarial story review for every shape, session chronicles, Atelier image prompts, Suno ambience prompts.",
+  "version": "0.11.0",
   "author": {
     "name": "Stefano Sibilia"
   },

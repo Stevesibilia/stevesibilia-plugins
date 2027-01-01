@@ -7,7 +7,9 @@ Il rapporto va nella conversazione, in Markdown. Breve dove può, preciso dove d
 ```markdown
 ## Revisione: [titolo]
 
-**Cosa ho letto:** [documento, e il contesto usato: nota della campagna, schede]
+**Forma:** [classica, open world, a braccio o campagna, e da che cosa si riconosce]
+
+**Cosa ho letto:** [documento, e il contesto usato: campagna, schede, log dei brainstorm]
 
 **Verdetto:** [una frase: regge, regge con riserve, non regge, e perché]
 
@@ -33,11 +35,15 @@ Il rapporto va nella conversazione, in Markdown. Breve dove può, preciso dove d
 
 ## Gravità
 
-| Gravità       | Quando                                                                                                              |
-| ------------- | ------------------------------------------------------------------------------------------------------------------- |
-| **bloccante** | La storia può fermarsi al tavolo: climax impossibile, rivelazione irraggiungibile, scena chiave senza accesso       |
-| **serio**     | È probabile che il tavolo si confonda, si annoi o venga costretto; una scelta sensata dei giocatori non ha risposta |
-| **minore**    | Imprecisione, incoerenza di dettaglio, errore di struttura del modello                                              |
+| Gravità       | Quando                                                                                                                                                         |
+| ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **bloccante** | La storia può fermarsi al tavolo: climax impossibile, rivelazione irraggiungibile, scena o luogo chiave senza accesso, testo da leggere che svela la soluzione |
+| **serio**     | È probabile che il tavolo si confonda, si annoi o venga costretto; una scelta sensata dei giocatori non ha risposta                                            |
+| **minore**    | Imprecisione, incoerenza di dettaglio, errore di struttura del modello                                                                                         |
+
+In un open world la storia non si ferma quasi mai: il calendario va avanti. Lì è **bloccante** ciò che toglie al tavolo una rivelazione o un finale importante: un luogo che nessuno può trovare, una strada sola che una prova fallita chiude.
+
+La posizione si indica con l'identificativo (S5, L3, R2), con il nome della sfida o con la riga del calendario («Se nessuno interviene, venerdì notte»).
 
 Ordina per gravità, poi per posizione nel documento. Numera P1, P2… per poterli citare nel brainstorming.
 
@@ -47,6 +53,8 @@ Su «L'Ancora di Sabaoth», l'esempio di `enhanced-avventure-rpg`. Illustra la f
 
 ```markdown
 ## Revisione: L'Ancora di Sabaoth
+
+**Forma:** classica: ha «Scene» e una tabella «Indizi».
 
 **Cosa ho letto:** il documento dell'avventura; nessuna nota di campagna (one-shot).
 
