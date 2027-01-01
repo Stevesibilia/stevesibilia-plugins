@@ -17,7 +17,7 @@
     {
       "name": "rpg-prep",
       "source": "./plugins/rpg-prep",
-      "description": "Pre-session toolkit for tabletop RPG game masters: write table-ready adventures (Italian GM notes), turn sessions into in-world chronicles, generate Midjourney prompts for scene/NPC art and Suno prompts for session music. Requires essentials.",
+      "description": "Pre-session toolkit for tabletop RPG game masters: write table-ready adventures (Italian GM notes), turn sessions into in-world chronicles, write Atelier image prompts for scene/NPC art and Suno prompts for session music. Requires essentials.",
       "author": {
         "name": "Stefano Sibilia"
       }

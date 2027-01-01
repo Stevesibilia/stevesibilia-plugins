@@ -163,7 +163,7 @@ Identificativi, ricercabili con Ctrl+F:
 
 ## Appendice: stile visivo e sonoro
 
-<!-- Non serve al tavolo. Stile comune per midjourney-prompts e le skill di Suno. -->
+<!-- Non serve al tavolo. Stile comune per atelier-prompts e le skill di Suno. -->
 
 ### Campagna
 

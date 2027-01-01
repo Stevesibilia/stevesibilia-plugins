@@ -1,6 +1,6 @@
 # Installing the plugins
 
-Nine skills: `campagna-rpg`, `enhanced-avventure-rpg`, `impagina-avventura`, `revisione-avventura`, `cronaca-di-sessione`, `scrittura-italiana`, `midjourney-prompts`, `suno-prompts`, `suno-prompt-creator`.
+Nine skills: `campagna-rpg`, `enhanced-avventure-rpg`, `impagina-avventura`, `revisione-avventura`, `cronaca-di-sessione`, `scrittura-italiana`, `atelier-prompts`, `suno-prompts`, `suno-prompt-creator`.
 
 The repository is public at <https://github.com/Stevesibilia/stevesibilia-plugins> and is a Claude plugin marketplace named `stevesibilia`. `.claude-plugin/marketplace.json` lists two plugins:
 
@@ -81,7 +81,7 @@ Skills trigger when the request matches their description. A typical flow:
   → revisione-avventura reports the problems in the chat, then brainstorms fixes
 
 > Dammi le immagini per tutte le scene
-  → midjourney-prompts reads the visual: fields, emits MJ prompts
+  → atelier-prompts reads the visual: fields, writes image prompts, asks before generating
 
 > E le musiche
   → suno-prompts reads the mood: fields, emits Suno prompts

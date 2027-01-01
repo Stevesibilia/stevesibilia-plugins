@@ -7,7 +7,7 @@ description: "Prepara avventure, one-shot e sessioni di GDR come situazioni da g
 
 Aiuta un master a trasformare un'idea, o un'avventura già scritta, in un documento da **consultare durante la sessione**. Il documento non si legge da cima a fondo: si scorre. Ogni scena, luogo o sfida basta a se stessa, si trova con una ricerca, e quello che serve solo prima o dopo la partita sta in fondo.
 
-Il documento è in **italiano**. Le chiavi `visual:` e `mood:` restano in inglese perché altre skill (`midjourney-prompts`, `suno-prompts`, `suno-prompt-creator`) le leggono. Applica sempre la skill `scrittura-italiana`: niente trattino lungo né medio, virgolette basse, punteggiatura italiana, anche nei titoli.
+Il documento è in **italiano**. Le chiavi `visual:` e `mood:` restano in inglese perché altre skill (`atelier-prompts`, `suno-prompts`, `suno-prompt-creator`) le leggono. Applica sempre la skill `scrittura-italiana`: niente trattino lungo né medio, virgolette basse, punteggiatura italiana, anche nei titoli.
 
 ## La regola d'oro
 
@@ -110,4 +110,4 @@ Principi validi per ogni profilo:
 - **In Promptbook**, se il progetto esiste o il master ne vuole uno. Riferisci errori e avvisi rimasti, chiudi con una voce nel log dei brainstorm e le cose da fare. Il PDF per il tavolo si fa nell'app, con il suo pulsante PDF.
 - **In un file**, altrimenti: dove il master chiede, o `avventure/<campagna>/<titolo>.md`. Se il master usa ancora Joplin e lo chiede, crea la nota lì.
 
-Alla fine, se c'è un'appendice, proponi di generare immagini o musica con `midjourney-prompts` o con le skill di Suno.
+Alla fine, se c'è un'appendice, proponi di generare immagini o musica con `atelier-prompts` o con le skill di Suno.

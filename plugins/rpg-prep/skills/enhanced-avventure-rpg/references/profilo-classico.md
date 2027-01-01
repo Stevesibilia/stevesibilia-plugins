@@ -250,7 +250,7 @@ Ordine: S1 apre, S5 chiude; S2, S3 e S4 in qualunque ordine. S4 è facoltativa.
 
 ## Appendice: immagini e musica
 
-<!-- Non serve al tavolo. Le chiavi restano in inglese per midjourney-prompts e per le skill di Suno.
+<!-- Non serve al tavolo. Le chiavi restano in inglese per atelier-prompts e per le skill di Suno.
      Stessi titoli delle scene. -->
 
 ### S1. [Nome]
