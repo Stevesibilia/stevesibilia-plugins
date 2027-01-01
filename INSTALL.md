@@ -53,7 +53,7 @@ On claude.ai, remove the marketplace under **Customize → Plugins**, add it aga
 
 ## 3. Fallback: zip upload on claude.ai
 
-Every tag builds one zip per skill, across both plugins, and attaches them to the [release](https://github.com/Stevesibilia/stevesibilia-plugins/releases), built by `.github/workflows/release.yml`. On claude.ai: **Settings → Capabilities → Skills → Upload skill**, one zip per skill. Re-upload after each release.
+Every tag builds one zip per skill, across both plugins, and attaches them to the [release](https://github.com/Stevesibilia/stevesibilia-plugins/releases), built by `.github/workflows/release.yml`. The workflow runs the tests first, and a failing test stops the release. On claude.ai: **Settings → Capabilities → Skills → Upload skill**, one zip per skill. Re-upload after each release.
 
 To build the zips locally:
 
