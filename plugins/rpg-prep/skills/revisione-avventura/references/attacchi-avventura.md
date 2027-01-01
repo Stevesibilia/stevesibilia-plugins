@@ -50,7 +50,7 @@ Attenzione ai falsi allarmi: le note del master possono nominare i PG in frasi c
 - un'**emozione** dei PG («vi sentite osservati»);
 - un'**azione** dei PG («entrate e chiudete la porta»).
 
-Un testo letto ad alta voce non si può ritirare: se dà il nome del colpevole o il segreto del luogo, il problema è bloccante o serio, non di stile. Un nome che i personaggi conoscono già (il loro paese, chi li ha chiamati) va bene. La regola completa sta in [scrittura.md](../../enhanced-avventure-rpg/references/scrittura.md#il-testo-da-leggere).
+Un testo letto ad alta voce non si può ritirare: se svela la soluzione il problema è bloccante, se svela altro è serio; non è mai una questione di stile. Un nome che i personaggi conoscono già (il loro paese, chi li ha chiamati) va bene. Per proporre una correzione, la regola completa sta in [scrittura.md](../../enhanced-avventure-rpg/references/scrittura.md#il-testo-da-leggere).
 
 ### 3. Ritmo e ricompensa
 

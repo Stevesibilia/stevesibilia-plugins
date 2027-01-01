@@ -41,7 +41,7 @@ Il rapporto va nella conversazione, in Markdown. Breve dove può, preciso dove d
 | **serio**     | È probabile che il tavolo si confonda, si annoi o venga costretto; una scelta sensata dei giocatori non ha risposta                                            |
 | **minore**    | Imprecisione, incoerenza di dettaglio, errore di struttura del modello                                                                                         |
 
-In un open world la storia non si ferma quasi mai: il calendario va avanti. Lì è **bloccante** ciò che toglie al tavolo una rivelazione o un finale senza che nessuno se ne accorga.
+In un open world la storia non si ferma quasi mai: il calendario va avanti. Lì è **bloccante** ciò che toglie al tavolo una rivelazione o un finale importante: un luogo che nessuno può trovare, una strada sola che una prova fallita chiude.
 
 La posizione si indica con l'identificativo (S5, L3, R2), con il nome della sfida o con la riga del calendario («Se nessuno interviene, venerdì notte»).
 

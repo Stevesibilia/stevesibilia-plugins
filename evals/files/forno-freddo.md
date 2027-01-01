@@ -27,7 +27,7 @@ A Valtersa lavorano il vetro quaranta famiglie, tutte per la vetreria Corsani. I
 
 La vetreria è fallita da ottobre, ma lo sa solo chi tiene i conti: Ottavia Corsani, sorella del padrone morto. Domenica notte Ottavia è scesa al forno, ha chiuso la leva dell'aria e ha aspettato che il fuoco morisse. L'assicurazione paga un guasto, non un fallimento.
 
-Tobia Renzi, il fuochista, è tornato prima del previsto e l'ha vista. Ottavia gli ha dato cento lire e gli ha detto di sparire fino a mercoledì, poi di prendere il treno. Tobia ha accettato, e se ne vergogna.
+Tobia Renzi, il fuochista di turno, aveva lasciato il posto per andare a prendere la pipa. È rientrato e l'ha vista. Ottavia gli ha dato cento lire e gli ha detto di sparire fino a mercoledì, quando passa il primo treno dopo la neve. Poi se n'è andata in fretta, e la leva è rimasta abbassata. Tobia ha accettato, e se ne vergogna.
 
 ### Chi chiama gli eroi
 
@@ -61,23 +61,23 @@ Chi ha bisogno di un colpevole ha già scelto Ilario Bassi, licenziato a Natale 
 
 ## Se nessuno interviene
 
-| Quando            | Che cosa accade                                              | Che cosa si nota                                                     |
-| ----------------- | ------------------------------------------------------------ | -------------------------------------------------------------------- |
-| Lunedì mattina    | il forno è freddo; Ottavia manda un telegramma in città      | il camino della vetreria non fuma, e si vede da tutta la valle       |
-| Lunedì sera       | il crogiolo si spacca                                        | uno schianto che si sente fino all'osteria                           |
-| Martedì a mezzodì | arriva l'ispettore Ferrante, ospite della villa              | una slitta con le insegne della compagnia attraversa il paese        |
-| Martedì sera      | la folla trascina Ilario nel cortile della vetreria          | torce e voci, e l'osteria che si svuota di colpo                     |
-| Mercoledì mattina | Ferrante firma il guasto; Tobia prende il treno delle undici | la slitta riparte, e sul marciapiede della stazione c'è un uomo solo |
-| Mercoledì sera    | Ottavia paga i creditori e chiude la vetreria per sempre     | un cartello sul cancello; Ilario, picchiato, perde l'uso di una mano |
+| Quando            | Che cosa accade                                                                   | Che cosa si nota                                                     |
+| ----------------- | --------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| Lunedì mattina    | il forno è freddo; Ottavia manda un telegramma in città                           | il camino della vetreria non fuma, e si vede da tutta la valle       |
+| Lunedì sera       | il crogiolo si spacca                                                             | uno schianto che si sente fino all'osteria                           |
+| Martedì a mezzodì | arriva l'ispettore Ferrante, ospite della villa                                   | una slitta con le insegne della compagnia attraversa il paese        |
+| Martedì sera      | la folla trascina Ilario nel cortile della vetreria                               | torce e voci, e l'osteria che si svuota di colpo                     |
+| Mercoledì mattina | Ferrante firma il guasto; Tobia prende il treno delle undici                      | la slitta riparte, e sul marciapiede della stazione c'è un uomo solo |
+| Mercoledì sera    | Ottavia promette ai creditori il denaro in arrivo e chiude la vetreria per sempre | un cartello sul cancello; Ilario, picchiato, perde l'uso di una mano |
 
 ## Rivelazioni e colpi di scena
 
-| #   | Rivelazione                           | Strade per arrivarci                                                                                                      |
-| --- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| R1  | Il forno è stato spento da qualcuno   | la leva dell'aria, chiusa a mano (L1); i vecchi soffiatori all'osteria sanno che un forno così ci mette ore a morire (L2) |
-| R2  | La vetreria è fallita da ottobre      | le lettere dei creditori (L3); il carrettiere della sabbia, che non è pagato da mesi (L2)                                 |
-| R3  | È stata Ottavia                       | Tobia l'ha vista, e lo dice se la prova riesce (L4, sfida «Il fuochista»)                                                 |
-| R4  | Tobia è vivo e vicino, e non ha colpa | i carbonai comprano un pane in più (L2); il suo cappotto buono, rimasto al gancio (L1)                                    |
+| #   | Rivelazione                              | Strade per arrivarci                                                                                                      |
+| --- | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| R1  | Il forno è stato spento da qualcuno      | la leva dell'aria, chiusa a mano (L1); i vecchi soffiatori all'osteria sanno che un forno così ci mette ore a morire (L2) |
+| R2  | La vetreria è fallita da ottobre         | le lettere dei creditori (L3); il carrettiere della sabbia, che non è pagato da mesi (L2)                                 |
+| R3  | È stata Ottavia                          | Tobia l'ha vista, e lo dice se la prova riesce (L4, sfida «Il fuochista»)                                                 |
+| R4  | Tobia è vivo e vicino, e non è stato lui | i carbonai comprano un pane in più (L2); il suo cappotto buono, rimasto al gancio (L1)                                    |
 
 ## Punti di partenza
 
@@ -138,7 +138,7 @@ Voci in paese, da distribuire a piacere:
 
 **Cosa si può scoprire**
 
-- Ilario domenica notte ha dormito su una panca: lo dicono Rosalba e chi lo ha scavalcato per uscire.
+- Ilario domenica notte ha dormito su una panca: lo dicono Rosalba e chi lo ha scavalcato per uscire. A Rosalba sola non crede nessuno: è la sorella del fuochista sparito.
 - I vecchi sanno che un forno così ci mette ore a morire: chi lo ha spento è rimasto a guardare.
 - Il carrettiere non è pagato da ottobre, e non porta più sabbia.
 - I carbonai sono tre, e da lunedì comprano pane per quattro. Rosalba lo dice a chiunque le chieda di Tobia senza accusarlo, e indica il sentiero per la capanna (L4).
@@ -158,7 +158,7 @@ Voci in paese, da distribuire a piacere:
 
 **Chi c'è**
 
-- Ottavia Corsani. Parla di un guasto e non ammette altro, qualunque cosa le si dica.
+- Ottavia Corsani. Parla di un guasto, e non ammette mai di avere spento il forno.
 - L'ispettore Ferrante, da martedì a mezzodì.
 
 **Cosa si può scoprire**
@@ -167,10 +167,12 @@ Voci in paese, da distribuire a piacere:
 - Nello scrittoio ci sono le lettere dei creditori, tutte da ottobre in poi.
 - Ferrante non firma se qualcuno gli mostra che la leva si chiude solo a mano.
 
-| Se gli eroi…                        | Allora…                                                                           |
-| ----------------------------------- | --------------------------------------------------------------------------------- |
-| mostrano a Ferrante le lettere      | rimanda la firma e chiede a Ottavia i registri; lei prende tempo fino a sera      |
-| accusano Ottavia senza un testimone | li mette alla porta, e racconta a Ferrante che il paese cerca un capro espiatorio |
+| Se gli eroi…                            | Allora…                                                                                  |
+| --------------------------------------- | ---------------------------------------------------------------------------------------- |
+| mostrano a Ferrante le lettere          | rimanda la firma e chiede a Ottavia i registri; lei prende tempo fino a sera             |
+| minacciano di raccontare del fallimento | Ottavia offre tre settimane di paghe in cambio del silenzio, e del forno non dice niente |
+| le portano davanti Tobia                | dice che è stato lui, e mostra che dalla cassa mancano cento lire                        |
+| accusano Ottavia senza un testimone     | li mette alla porta, e racconta a Ferrante che il paese cerca un capro espiatorio        |
 
 > [!riquadro|laterale] Prove
 > Aprire lo scrittoio senza farsi sentire è difficile (4 b) e poco pericoloso (esci di scena estraendo 4 b). Diventa facile (2 b) mentre Ottavia è a tavola con l'ispettore.
@@ -178,7 +180,7 @@ Voci in paese, da distribuire a piacere:
 ### L4. La capanna dei carbonai
 
 > [!leggi]
-> Il sentiero finisce in una radura nera. Tre cataste di legna coperte di terra fumano piano, e la neve intorno si è sciolta in un cerchio. La capanna ha una porta di tela. Davanti ci sono quattro paia di zoccoli e, un po' in disparte, un paio di scarponi con le punte bruciate. Dentro qualcuno smette di parlare.
+> Il sentiero finisce in una radura nera. Tre cataste di legna coperte di terra fumano piano, e la neve intorno si è sciolta in un cerchio. La capanna ha una porta di tela. Davanti ci sono tre paia di zoccoli e, un po' in disparte, un paio di scarponi con le punte bruciate. Dentro qualcuno smette di parlare.
 
 **Che posto è:** la carbonaia sopra il paese, a un'ora di cammino dall'osteria.
 
@@ -247,7 +249,7 @@ Tobia sa chi ha chiuso l'aria, perché è rientrato a prendere la pipa ed è rim
 
 **Difficoltà e pericolo delle prove**
 
-- Calmare la folla a parole è difficile (4 b) e abbastanza pericoloso (esci di scena estraendo 3 b). Diventa facile (2 b) se Rosalba dice dove ha dormito Ilario.
+- Calmare la folla a parole è difficile (4 b) e abbastanza pericoloso (esci di scena estraendo 3 b). Diventa facile (2 b) se con Rosalba parla un altro testimone dell'osteria.
 - Portare via Ilario di forza è normale (3 b) e molto pericoloso (esci di scena estraendo 2 b).
 
 **Possibili sventure:** Contuso, Malvisto, Ustionato.
@@ -267,4 +269,4 @@ Nessuno nel cortile crede davvero che sia stato Ilario, ma tutti hanno bisogno c
 - **Il guasto.** Nessuno fa niente: Ferrante firma, Tobia parte, la vetreria chiude e Ilario resta con una mano sola.
 - **La verità di Tobia.** Tobia parla davanti all'ispettore: l'assicurazione non paga, Ottavia viene arrestata, e il paese sa di essere fallito.
 - **Il forno riparte.** Un crogiolo intero arriva alla vetreria: i soffiatori riaccendono da soli, con i debiti dei Corsani ancora da pagare.
-- **L'accordo.** L'ispettore sa delle lettere ma non ha un testimone: la pratica resta aperta, e Valtersa aspetta la primavera senza paghe.
+- **L'accordo.** L'ispettore sa che la leva si chiude a mano, o ha letto le lettere, ma non ha un testimone: la pratica resta aperta, e Valtersa aspetta la primavera senza paghe.
