@@ -135,7 +135,7 @@ testo lo spezzano.
 
 ### Formattazione del testo
 
-Tutte le cronache della campagna hanno la stessa impaginazione, così nell'archivio si
+Tutte le cronache della campagna hanno la stessa formattazione, così nell'archivio si
 leggono come un unico libro:
 
 - **Titolo** con `#`, in maiuscolo: `# LA CRONACA DEL GABBIANO`.
