@@ -2,7 +2,7 @@
 
 Un caso, un territorio e delle persone che vogliono qualcosa. Non ci sono scene da percorrere: ci sono **luoghi** dove andare, **PNG** che agiscono per i loro motivi, un **calendario** di ciò che accade se nessuno interviene e delle **rivelazioni** a cui si arriva per più strade. È la forma predefinita per Not the End, e va bene per ogni sistema quando il tavolo decide da solo dove andare.
 
-Prima di scrivere leggi [esempio-open-world.md](esempio-open-world.md): mostra ogni sezione descritta qui, con la densità giusta. È un'avventura inventata: prendine la forma, non i contenuti.
+Prima di scrivere leggi [esempio-open-world.md](esempio-open-world.md): mostra ogni sezione descritta qui, con la densità giusta. È un'avventura inventata: prendine la forma, non i contenuti. Come si scrive ogni testo sta in [scrittura.md](scrittura.md).
 
 ## Cosa cambia rispetto al profilo classico
 
@@ -37,7 +37,7 @@ Facoltativa. Il monologo in prima persona di un personaggio, fra 70 e 135 parole
 
 ### 3. Contesto
 
-Prosa, non elenchi, sotto brevi titoli `###`: la situazione, che cosa sta succedendo davvero, chi porta il caso agli eroi, chi ci guadagna e chi ci perde. Lunga quanto serve. Per ogni PNG che conta, una nota a lato (`> [!riquadro|laterale] Nome`) di 25-60 parole su aspetto e modi.
+Prosa, non elenchi, sotto brevi titoli `###`. Che cosa deve dire sta in [scrittura.md](scrittura.md#il-contesto). Per ogni PNG che gli eroi incontreranno, una nota a lato (`> [!riquadro|laterale] Nome`) su aspetto e modi, qui o nel luogo dove lo si incontra: [come si scrive](scrittura.md#le-note-sui-personaggi-di-supporto).
 
 ### 4. PNG: moventi e scopi
 
@@ -77,7 +77,7 @@ Una per titolo, `### Nome`, **senza identificativo**: un titolo come `### S1. No
 - **Difficoltà e pericolo delle prove**: un elenco, un'azione per riga, con il suo motivo e le sue eccezioni;
 - **Possibili sventure:** due o tre, brevi;
 - **Possibili complicazioni**: ciò che il mondo fa, mai ciò che fa un eroe;
-- **Approfondimenti**: in prosa, che cosa sa il PNG, che cosa vuole, che cosa fa sotto pressione;
+- **Approfondimenti**: un paragrafo intero per ogni sfida, anche minore ([che cosa contiene](scrittura.md#gli-approfondimenti-di-una-sfida));
 - una sola nota a lato, intitolata «Obiettivi», «Informazioni» o «Conseguenze».
 
 Una sfida completa per ciò che conta; una nota a lato nel luogo per tutto il resto.
@@ -88,9 +88,9 @@ Gli esiti e che cosa li provoca, compreso quello in cui nessuno fa niente. Non c
 
 ### 11. In fondo, solo se serve
 
-- **Tratti, risorse e nomi suggeriti**: liste brevi per chi crea un eroe al tavolo.
+- **Tratti, risorse e nomi suggeriti**: liste brevi per chi crea un eroe al tavolo ([quali](scrittura.md#tratti-risorse-e-nomi-suggeriti)).
 - **Pregenerati**: solo su richiesta, con le regole di creazione del sistema.
-- **Storico e inventato**: per un'avventura nata da un caso vero, due liste brevi, che cosa è storico e che cosa è inventato.
+- **Storico e inventato**: per un'avventura nata da un caso vero ([casi-reali.md](casi-reali.md)).
 - **Appendice: immagini e musica**: `visual:` e `mood:` in inglese, sotto lo stesso titolo del luogo (`### L3. Nome`).
 
 ## Modello
@@ -131,7 +131,7 @@ _[Nome, ruolo]_
 [Prosa.]
 
 > [!riquadro|laterale] [Nome del PNG]
-> [Aspetto e modi, 25-60 parole.]
+> [25-60 parole: che cosa si vede per prima, come parla, un'abitudine.]
 
 ## PNG: moventi e scopi
 
@@ -210,7 +210,7 @@ _[Nome, ruolo]_
 
 **Approfondimenti**
 
-[Prosa: che cosa sa, che cosa vuole, che cosa fa sotto pressione.]
+[Un paragrafo, 60 parole o più: che cosa sa, che cosa vuole, che cosa fa sotto pressione, che cosa cambia se gli eroi tornano.]
 
 > [!riquadro|laterale] Obiettivi
 >
@@ -228,3 +228,4 @@ _[Nome, ruolo]_
 - Ogni luogo è raggiungibile, e ogni `→ Sfide: Nome` corrisponde a un titolo di «Sfide».
 - Il calendario si legge da solo: togli gli eroi e la storia arriva comunque alla fine.
 - Ogni luogo e ogni sfida ha il suo testo da leggere.
+- Ogni sfida ha un paragrafo intero di «Approfondimenti», e ogni PNG che si incontra ha la sua nota su aspetto e modi.
