@@ -28,6 +28,14 @@ After this change the review attacks each shape with the right questions and wor
 9. **`enhanced-avventure-rpg` step 1 follows:** it reads the campaign from the Promptbook campaign project first and the Joplin note «Campagna: <nome>» only when there is no such project.
 10. **No change to the campaign's content model** (fronts, arcs, clocks, threads, endings) and none to `controlla.py` of either skill.
 
+## Departures accepted in review
+
+- **Shape rule:** a section the template marks optional counts only when the document fills it, and a `formato` saying «a braccio» wins (decision 1).
+- **Content without a section of its own:** where the built-in campaign template has an equivalent, the skill says where the content goes; only the fronts table of «A colpo d'occhio» and «Controllo» are reported as having no home (decision 8).
+- **New file** `campagna-rpg/references/campagna-in-promptbook.md` for what differs from `promptbook.md`.
+- **Campaign check:** the app does not check campaigns, so the skill runs `controlla.py` on a temporary file before writing the sections.
+- **One extra commit** sharpening two severity rules after a trial review of the new eval.
+
 ## Rejected
 
 - **Writing the review report into the document or a research note.** The document is the master's; the chat and the brainstorm log are where decisions are kept.
