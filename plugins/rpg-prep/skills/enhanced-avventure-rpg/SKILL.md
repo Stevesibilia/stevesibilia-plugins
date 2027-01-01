@@ -112,7 +112,7 @@ Principi validi per ogni profilo:
 ### 6. Consegna
 
 - **In Promptbook**, se il progetto esiste o il master ne vuole uno. Riferisci errori e avvisi rimasti, chiudi con una voce nel log dei brainstorm e le cose da fare. Il PDF per il tavolo si fa nell'app, con il suo pulsante PDF.
-- **In un file**, altrimenti: dove il master chiede, o `avventure/<campagna>/<titolo>.md`. Se il master usa ancora Joplin e lo chiede, crea la nota lì.
+- **In un file**, altrimenti: dove il master chiede, o `avventure/<campagna>/<titolo>.md`. Se il master usa ancora Joplin e lo chiede, crea la nota lì. Il PDF si fa solo in Promptbook: se il master lo vuole per un'avventura che sta in un file, digli che non c'è un'altra strada e proponi di creare un progetto Promptbook a partire dal file. Crealo solo dopo il suo sì, seguendo [promptbook.md](references/promptbook.md).
 
 In tutti e due i casi **elenca al master i dettagli inventati** nei testi da leggere (un odore, un oggetto, un suono), luogo per luogo, così può accettarli o tagliarli uno per uno. In Promptbook l'elenco va anche nella voce del log dei brainstorm.
 
