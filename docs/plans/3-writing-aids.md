@@ -45,8 +45,8 @@ Measured on the owner's own adventure before and after a rewrite (counts only): 
 ### 1. References
 
 - [x] 1.1 Plan committed on the branch.
-- [ ] 1.2 Write `references/scrittura.md` in Italian from decisions 2 to 9, with one short invented example per part (a read-aloud done badly and done well; a side note; an «Approfondimenti» paragraph).
-- [ ] 1.3 Write `references/casi-reali.md` in Italian from decision 10, with an invented example of a mismatch found in research.
+- [x] 1.2 Write `references/scrittura.md` in Italian from decisions 2 to 9, with one short invented example per part (a read-aloud done badly and done well; a side note; an «Approfondimenti» paragraph).
+- [x] 1.3 Write `references/casi-reali.md` in Italian from decision 10, with an invented example of a mismatch found in research.
 
 ### 2. Skill and profiles
 
