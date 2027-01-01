@@ -44,8 +44,8 @@ After this change the review attacks each shape with the right questions and wor
 
 ### 2. Campaign
 
-- [ ] 2.1 `campagna-rpg/SKILL.md` and its references: Promptbook first, Joplin as fallback (decision 8). Read the built-in campaign template with `list_templates` and `get_template` before writing, and list in the hand-back every section of the skill's model that the template lacks.
-- [ ] 2.2 `enhanced-avventure-rpg/SKILL.md` step 1 (decision 9).
+- [x] 2.1 `campagna-rpg/SKILL.md` and its references: Promptbook first, Joplin as fallback (decision 8). Read the built-in campaign template with `list_templates` and `get_template` before writing, and list in the hand-back every section of the skill's model that the template lacks.
+- [x] 2.2 `enhanced-avventure-rpg/SKILL.md` step 1 (decision 9).
 
 ### 3. Evals, docs, version
 
