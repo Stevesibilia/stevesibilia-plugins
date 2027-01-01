@@ -53,4 +53,4 @@ Due limiti di Promptbook oggi:
 
 ## 7. Immagini e musica
 
-I prompt stanno nella bacheca del progetto (`get_board`) e non sono compito di questa skill: se il master li vuole, passa alle skill di immagini e musica. Nel documento, `visual:` e `mood:` restano solo in appendice, se il modello la prevede.
+I prompt stanno nella bacheca del progetto (`get_board`) e non sono compito di questa skill: se il master li vuole, passa a `atelier-prompts` per le immagini e alle skill di Suno per la musica. Nel documento, `visual:` e `mood:` restano solo in appendice, se il modello la prevede.

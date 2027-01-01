@@ -69,7 +69,7 @@ Principi:
 - **Una riga vuota prima di ogni campo.** Ogni campo in grassetto è un paragrafo a sé. Senza riga vuota, Joplin attacca il campo alla riga precedente.
 - **Elenchi e tabelle, non prosa.** La nota si consulta, non si legge.
 - **Niente meccaniche inventate.** Per sistemi con regole pubblicate, le statistiche stanno nei manuali o in GDR Archive; qui al massimo un riferimento.
-- **Stile in appendice.** `visual:` e `mood:` per la campagna e per i fronti stanno solo in «Appendice: stile visivo e sonoro», per `midjourney-prompts` e le skill di Suno.
+- **Stile in appendice.** `visual:` e `mood:` per la campagna e per i fronti stanno solo in «Appendice: stile visivo e sonoro», per `atelier-prompts` e le skill di Suno.
 
 ## Controlli prima di consegnare
 

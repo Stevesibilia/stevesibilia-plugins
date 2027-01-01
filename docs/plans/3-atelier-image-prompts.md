@@ -42,9 +42,9 @@ Today the plugin ships `midjourney-prompts`, which writes Midjourney syntax (`--
 
 ### 2. Retire the old skill
 
-- [ ] 2.1 `git mv plugins/rpg-prep/skills/midjourney-prompts archive/skills/midjourney-prompts`.
-- [ ] 2.2 Replace every pointer to `midjourney-prompts`: `enhanced-avventure-rpg/SKILL.md` (two places), `enhanced-avventure-rpg/references/profilo-classico.md`, `campagna-rpg/SKILL.md`, `campagna-rpg/references/modello.md`. Read `enhanced-avventure-rpg/references/promptbook.md` section 7 and name the new skill there.
-- [ ] 2.3 README (skill table and the chain paragraph), INSTALL (skill list and the flow line), `plugins/rpg-prep/.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` descriptions.
+- [x] 2.1 `git mv plugins/rpg-prep/skills/midjourney-prompts archive/skills/midjourney-prompts`.
+- [x] 2.2 Replace every pointer to `midjourney-prompts`: `enhanced-avventure-rpg/SKILL.md` (two places), `enhanced-avventure-rpg/references/profilo-classico.md`, `campagna-rpg/SKILL.md`, `campagna-rpg/references/modello.md`. Read `enhanced-avventure-rpg/references/promptbook.md` section 7 and name the new skill there.
+- [x] 2.3 README (skill table and the chain paragraph), INSTALL (skill list and the flow line), `plugins/rpg-prep/.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` descriptions.
 
 ### 3. Evals and version
 
