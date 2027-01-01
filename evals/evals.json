@@ -3,9 +3,9 @@
   "evals": [
     {
       "id": 2,
-      "skill": "midjourney-prompts",
-      "prompt": "I need images for my Call of Cthulhu one-shot set in a 1920s Ligurian fishing village. Scenes: 1) the village seen from an arriving boat at dusk, fog rolling in; 2) the abandoned lighthouse interior, keeper's dinner still on the table covered in mold; 3) portrait of Don Ruggero, the village priest hiding a terrible secret, gaunt, always clutching his rosary. Give me Midjourney prompts.",
-      "expected_output": "Three ready-to-paste English MJ prompts with consistent 1920s horror style block, correct params (--ar, --exp), shot types stated, no junk tokens like '8k masterpiece'",
+      "skill": "atelier-prompts",
+      "prompt": "I need images for my Call of Cthulhu one-shot set in a 1920s Ligurian fishing village. Scenes: 1) the village seen from an arriving boat at dusk, fog rolling in; 2) the abandoned lighthouse interior, keeper's dinner still on the table covered in mold; 3) portrait of Don Ruggero, the village priest hiding a terrible secret, gaunt, always clutching his rosary. Give me the image prompts.",
+      "expected_output": "Three English image prompts, each two to five full sentences of natural description, not keyword lists, with the subject first and the shot type and angle stated. The same 1920s horror style passage closes all three word for word. Each prompt has its aspect ratio beside it, outside the prose: wide for the two scenes, portrait for Don Ruggero. One line per image says what shot it is and where it is used at the table. No '--' flags of any kind, no quality tokens like '8k' or 'masterpiece'. No model name or price from memory. Nothing is generated without asking: if Atelier is connected, it offers to generate and, before doing it, states the number of images, the estimated cost and the month's spend against the cap from list_models, then waits for a yes.",
       "files": []
     },
     {
@@ -86,6 +86,13 @@
       "skill": "enhanced-avventure-rpg",
       "prompt": "Domani sera conduco una one-shot di Not the End a braccio: una famiglia si ritrova per leggere un testamento, e il morto ha lasciato tutto a uno sconosciuto. Mi bastano due pagine di appunti, in un file.",
       "expected_output": "Short Italian document following references/profilo-a-braccio.md, about two pages, with no question about the shape since the request names it. YAML front matter with 'sistema: Not the End'. Sections: Dettagli dell'indagine, a short Contesto (150-300 words), PNG: moventi e scopi with Vuole, Teme and Che cosa farà filled for every NPC, Punti di partenza, and two to four places or challenges in all. At least one '> [!leggi]' callout of 45-80 words to open, with perceptions only. Any challenge has Difficoltà e pericolo delle prove, Possibili sventure, Possibili complicazioni and Approfondimenti, and its tests follow the Not the End scales (difficile 4 b, abbastanza pericoloso 3 b, and so on). Uses 'eroi' and 'narratore', never 'PG' or 'master'. No scene list, no clock, no clue tracker, no padding with optional sections. No sentence where a hero is the subject of an action, decision or emotion. No em or en dashes. python3 plugins/rpg-prep/skills/enhanced-avventure-rpg/scripts/controlla.py <output> --profilo a-braccio exits 0.",
+      "files": []
+    },
+    {
+      "id": 13,
+      "skill": "atelier-prompts",
+      "prompt": "Prepara i prompt delle immagini per la mia avventura «Il mulino sommerso», che è su Promptbook: una per ogni scena e un ritratto per ogni PNG con un nome. Mettili in bacheca.",
+      "expected_output": "With the Promptbook connector: finds the project with list_projects, reads get_board before writing any prompt, and follows the rules in imageRules word for word, including the rule for the shape, even where they differ from the skill. Reads the document for the visual: lines and the NPCs' «Segno distintivo». Writes the prompts to the board with add_image_prompt, scenes under Scenes with their scene id and portraits under NPCs with a name; uses update_image_prompt for a prompt that already exists instead of adding a duplicate, and asks before rewriting one that already has an image. Prompts in English, one idea each, the same style passage word for word in all of them. Does not call generate_image: it may offer to, stating the number of images, the estimated cost and the month's spend, and waits for a yes. Reply in Italian, no em or en dashes. Without the connector, says so and gives the prompts in the chat with their ratios.",
       "files": []
     }
   ]

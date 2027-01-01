@@ -48,7 +48,7 @@ Today the plugin ships `midjourney-prompts`, which writes Midjourney syntax (`--
 
 ### 3. Evals and version
 
-- [ ] 3.1 `evals/evals.json`: eval 2 targets `atelier-prompts`; its expectations ask for sentence prompts, a ratio beside each, no Midjourney flags, and no generation without asking. Add one eval for a Promptbook project: the expected behaviour is to read the board first and write prompts to it.
+- [x] 3.1 `evals/evals.json`: eval 2 targets `atelier-prompts`; its expectations ask for sentence prompts, a ratio beside each, no Midjourney flags, and no generation without asking. Add one eval for a Promptbook project: the expected behaviour is to read the board first and write prompts to it.
 - [ ] 3.2 `plugin.json` version `0.9.0`.
 
 ### 4. Checks
