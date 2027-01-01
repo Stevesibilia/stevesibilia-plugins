@@ -40,8 +40,12 @@ PREAMBLE_WORDS = 700
 SYNOPSIS_WORDS = (300, 600)
 GLOBAL_REMINDERS = 5
 
+NO_READ_ALOUD = "manca il testo da leggere («> [!leggi]»)"
 PROFILES = ("classico", "open-world", "a-braccio")
 READ_ALOUD_WORDS = (40, 95)
+INSIGHT_WORDS = 40
+# «Sfide» is the Not the End name; «Schede» is the sheet section of the other templates.
+CHALLENGE_SECTIONS = ("Sfide", "Schede")
 
 # Not the End: the number of negative tokens (b) that goes with each word.
 DIFFICULTY = [
@@ -55,6 +59,9 @@ DIFFICULTY = [
 DANGER = {"per niente": None, "poco": 4, "abbastanza": 3, "molto": 2, "moltissimo": 1, "estremamente": 1}
 
 COLUMN_MARK = re.compile(r"\s*\{(?:principale|laterale)\}\s*$")
+INSIGHT_FIELD = re.compile(r"\*\*Approfondimenti:?\*\*:?(.*)$")
+# A bold label that opens a field: alone on its line, or closed by a colon.
+FIELD = re.compile(r"\*\*[^*]+(?::\*\*|\*\*:|\*\*\s*(?:\{\w+\}\s*)?$)")
 
 
 class Report:
@@ -174,6 +181,7 @@ def check(path: Path, profile: str | None = None) -> tuple[str, Report]:
     else:
         check_common(lines, report)
         check_light(lines, report, npcs_required=profile == "open-world")
+        check_challenges(lines, report)
         if profile == "open-world":
             check_open_world(lines, report)
         if "not the end" in system_of(lines).lower():
@@ -210,6 +218,38 @@ def check_common(lines: list[str], report: Report) -> None:
         if re.match(r"\s*(visual|mood):", line):
             report.error(f"riga {i + 1}: «{line.split(':')[0].strip()}:» fuori dall'appendice")
 
+    check_insights(without_comments(lines), report)
+
+
+def check_insights(lines: list[str], report: Report) -> None:
+    """An «Approfondimenti» field is a full paragraph. Callouts inside it do not count."""
+    title = ""
+    for i, line in enumerate(lines):
+        if line.startswith("#"):
+            title = bare(line.lstrip("#").strip())
+        field = INSIGHT_FIELD.match(line)
+        if not field:
+            continue
+        body = [bare(field.group(1))]
+        for following in lines[i + 1:]:
+            if following.startswith("#") or FIELD.match(following):
+                break
+            if not following.startswith(">"):
+                body.append(following)
+        words = len(" ".join(body).split())
+        if words < INSIGHT_WORDS:
+            report.warn(f"«{title}»: «Approfondimenti» ha {words} parole (almeno {INSIGHT_WORDS})")
+
+
+def check_challenges(lines: list[str], report: Report) -> None:
+    """A challenge has its read-aloud text, in the shapes without scenes."""
+    text = without_comments(lines)
+    for name in CHALLENGE_SECTIONS:
+        span = find_section(lines, name)
+        for title, start, end in heads_of(text, span[0] + 1, span[1], "### ") if span else []:
+            if not read_aloud_in(text[start + 1:end]):
+                report.warn(f"sfida «{title}»: {NO_READ_ALOUD}")
+
 
 def check_light(lines: list[str], report: Report, npcs_required: bool) -> None:
     """What the two shapes without scenes need: the system and the NPCs' motives."""
@@ -227,7 +267,9 @@ def check_open_world(lines: list[str], report: Report) -> None:
         span = find_section(lines, name)
         entries[name] = heads_of(text, span[0] + 1, span[1], "### ") if span else []
         for title, start, end in entries[name]:
-            check_read_aloud(text[start + 1:end], f"{label} «{title}»", report)
+            check_read_aloud_length(text[start + 1:end], f"{label} «{title}»", report)
+            if name == "Luoghi" and not read_aloud_in(text[start + 1:end]):
+                report.warn(f"{label} «{title}»: {NO_READ_ALOUD}")
     if not entries["Luoghi"]:
         report.error("nessun luogo «### L1. Nome» dentro «## Luoghi»")
     for title, start, end in entries["Sfide"]:
@@ -239,12 +281,13 @@ def check_open_world(lines: list[str], report: Report) -> None:
             report.warn(f"manca la sezione «## {name}»")
 
 
-def check_read_aloud(body: list[str], where: str, report: Report) -> None:
-    texts = [text for kind, text in quotes_in(body) if kind == "leggi"]
-    if not texts:
-        report.warn(f"{where}: manca il testo da leggere («> [!leggi]»)")
+def read_aloud_in(body: list[str]) -> list[str]:
+    return [text for kind, text in quotes_in(body) if kind == "leggi"]
+
+
+def check_read_aloud_length(body: list[str], where: str, report: Report) -> None:
     low, high = READ_ALOUD_WORDS
-    for text in texts:
+    for text in read_aloud_in(body):
         words = len(text.split())
         if not low <= words <= high:
             report.warn(f"{where}: il testo da leggere ha {words} parole (tra {low} e {high})")

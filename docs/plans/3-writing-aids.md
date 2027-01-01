@@ -56,9 +56,9 @@ Measured on the owner's own adventure before and after a rewrite (counts only): 
 
 ### 3. Checker
 
-- [ ] 3.1 `scripts/controlla.py`: the two warnings of decision 11.
-- [ ] 3.2 `tests/test_controlla.py`: tests for both warnings, and that the classic profile does not get the first one.
-- [ ] 3.3 Both examples still give 0 errors; report their warnings.
+- [x] 3.1 `scripts/controlla.py`: the two warnings of decision 11.
+- [x] 3.2 `tests/test_controlla.py`: tests for both warnings, and that the classic profile does not get the first one.
+- [x] 3.3 Both examples still give 0 errors; report their warnings.
 
 ### 4. Evals and version
 

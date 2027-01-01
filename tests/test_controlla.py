@@ -232,6 +232,71 @@ class CommonTest(CheckTest):
         self.assert_clean(self.check(text, "a-braccio")[1])
 
 
+class WritingAidsTest(CheckTest):
+    BARE = "sfida «Ada»: manca il testo da leggere"
+    SHORT = "«Ada»: «Approfondimenti» ha"
+
+    def without_challenge_text(self, **parts):
+        head, tail = open_world(**parts).split("## Sfide")
+        return head + "## Sfide" + tail.replace(READ_ALOUD, "")
+
+    def with_insights(self, text):
+        return open_world() + "\n" + text + "\n"
+
+    def test_a_bare_challenge_warns_once_in_the_shapes_without_scenes(self):
+        for section in ("Sfide", "Sfide {principale}", "Schede"):
+            text = self.without_challenge_text(system="Kulthos").replace("## Sfide", f"## {section}")
+            for profile in ("open-world", "a-braccio"):
+                with self.subTest(section=section, profile=profile):
+                    _, report = self.check(text, profile)
+                    self.assertEqual(report.errors, [])
+                    self.assertEqual(len(report.warnings), 1, report.warnings)
+                    self.assert_one(report.warnings, self.BARE)
+
+    def test_a_handout_or_a_comment_is_not_the_challenge_text(self):
+        for block in ("> [!documento] Lettera\n> Cara Ada.", f"<!--\n{READ_ALOUD}\n-->"):
+            with self.subTest(block[:10]):
+                text = self.without_challenge_text().replace("### Ada\n", f"### Ada\n\n{block}\n")
+                self.assert_one(self.check(text, "a-braccio")[1].warnings, self.BARE)
+
+    def test_the_classic_profile_allows_a_bare_challenge(self):
+        # The classic example keeps its sheets under «Schede», with no read-aloud text.
+        text = CLASSIC.read_text(encoding="utf-8")
+        self.assertIn("\n## Schede\n", text)
+        self.assert_clean(self.check(text, "classico")[1])
+        _, report = self.check(self.without_challenge_text(), "classico")
+        self.assertEqual([m for m in report.warnings if self.BARE in m], [])
+
+    def test_short_insights_warn_in_every_profile(self):
+        text = self.with_insights("**Approfondimenti**\n\n" + "parola " * 39)
+        for profile in controlla.PROFILES:
+            with self.subTest(profile):
+                self.assert_one(self.check(text, profile)[1].warnings, self.SHORT + " 39 parole (almeno 40)")
+
+    def test_the_forms_of_an_insights_field(self):
+        words = "parola " * 20
+        full = {
+            "two paragraphs": f"**Approfondimenti**\n\n{words}\n\n{words}",
+            "on the same line": f"**Approfondimenti:** {words}{words}",
+            "a column mark": f"**Approfondimenti** {{principale}}\n\n{words}{words}",
+            "a bold name inside": f"**Approfondimenti**\n\n{words}\n\n**Ada** sa che {words}",
+        }
+        for name, text in full.items():
+            with self.subTest(name):
+                self.assert_clean(self.check(self.with_insights(text))[1])
+        short = {
+            "empty": ("**Approfondimenti**", 0),
+            "a callout does not count": (f"**Approfondimenti**\n\n{words}\n\n> [!riquadro] Note\n> {words}", 20),
+            "the next field does not count": (f"**Approfondimenti**\n\n{words}\n\n**Dove:** {words}", 20),
+            "the next heading does not count": (f"**Approfondimenti**\n\n{words}\n\n## Note\n\n{words}", 20),
+        }
+        for name, (text, count) in short.items():
+            with self.subTest(name):
+                _, report = self.check(self.with_insights(text))
+                self.assertEqual(report.errors, [])
+                self.assert_one(report.warnings, f"{self.SHORT} {count} parole")
+
+
 class CommandTest(unittest.TestCase):
     def run_script(self, *args):
         return subprocess.run([sys.executable, str(SCRIPT), *map(str, args)], capture_output=True, text=True)
