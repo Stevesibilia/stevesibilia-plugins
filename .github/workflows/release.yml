@@ -16,6 +16,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Run the tests
+        env:
+          # Keeps __pycache__ out of the skill zips built below.
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: python3 -m unittest discover -s tests
+
       - name: Build skill zips
         run: |
           mkdir -p dist

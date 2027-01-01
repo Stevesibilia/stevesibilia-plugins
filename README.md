@@ -35,7 +35,7 @@ Claude Code installs `essentials` with `rpg-prep`, because `rpg-prep` depends on
 
 ## Eval coverage
 
-Which eval in `evals/evals.json` covers which skill and shape. «None» marks a gap. The evals are prompts with an expected output, to run with a model by hand.
+Which eval in `evals/evals.json` covers which skill and shape. «None» marks a gap. The evals are prompts with an expected output, to run with a model by hand; the release workflow runs only the unit tests in `tests/`.
 
 | Skill                    | Shape or case                                                | Evals |
 | ------------------------ | ------------------------------------------------------------ | ----- |
@@ -71,6 +71,6 @@ plugins/essentials/
 archive/skills/                    superseded skills, kept for reference
 docs/similar-skills.md             similar skills found online, and what was borrowed
 evals/                             eval prompts and expected outputs
-tests/                             unit tests of the check script
+tests/                             unit tests of the check script, run before each release
 dist/                              zips built by CI on each tag (fallback for claude.ai)
 ```
