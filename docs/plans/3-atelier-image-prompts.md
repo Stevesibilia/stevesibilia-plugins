@@ -26,6 +26,13 @@ Today the plugin ships `midjourney-prompts`, which writes Midjourney syntax (`--
 11. **Iteration names the lever pulled:** composition goes to the framing sentence or the ratio; style drift to the style passage or a reference; a wrong detail to a more concrete sentence or to a new generation with the good image as reference. The skill says which lever it used.
 12. **The keys `visual:` and `mood:` do not change.** Other skills only change the name of the skill they point to.
 
+## Departures accepted in review
+
+- **Style passage:** one or two sentences, not two or three (decision 8), so the whole prompt stays within five sentences.
+- **References on the board:** Promptbook's `generate_image` takes the board's own image ids, not Atelier ids (decision 9). The skill says so and names `attach_atelier_image` to bring an Atelier image onto a board prompt.
+- **Cost unknown:** when `list_models` is not connected the skill says the cost is unknown and still waits for a yes (decision 7).
+- **Archive table:** `archive/README.md` gets a row for `midjourney-prompts`, added by the architect in review.
+
 ## Rejected
 
 - **Keeping `midjourney-prompts` beside the new skill.** The owner stopped using Midjourney; two image skills would compete for the same requests.
